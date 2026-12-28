@@ -291,20 +291,85 @@ button{ font:inherit; }
   margin:0; font-size:17px; font-weight:800; color:#1E2A25;
   letter-spacing:-.02em; line-height:1.4;
 }
-.uy-type-grid{ display:grid; grid-template-columns:1fr 1fr; gap:7px; margin:12px 0 0; }
-.uy-type-grid > div{
-  padding:9px 11px 8px; border-radius:12px;
-  background:var(--card-white); border:1px solid var(--line-soft);
+/* 02 피부 타입별 한눈에 비교표 */
+.uy-table-wrap{
+  background:var(--card); border:1px solid var(--line-soft);
+  border-radius:16px; overflow:hidden;
 }
-.uy-type-grid dt{ font-size:11.5px; font-weight:600; color:var(--sub); line-height:1.4; letter-spacing:-.005em; }
-.uy-type-grid dd{
-  margin:1px 0 0; font-size:14.5px; font-weight:800; color:var(--green);
-  line-height:1.4; letter-spacing:-.015em;
+.uy-tbl{
+  width:100%; border-collapse:collapse; table-layout:fixed;
+  font-size:12.5px; line-height:1.35;
 }
-.uy-type-grid dd small{
-  display:block; font-size:11.5px; font-weight:600; color:var(--sub);
-  letter-spacing:-.01em; line-height:1.4;
+.uy-tbl thead th{
+  background:var(--green); color:#F8F4EC;
+  padding:11px 4px; font-weight:800; font-size:11.5px;
+  text-align:center; letter-spacing:-.02em;
 }
+.uy-tbl thead th:first-child{ width:25%; }
+.uy-tbl thead th:nth-child(2){ width:18%; }
+.uy-tbl thead th:nth-child(3){ width:17%; }
+.uy-tbl thead th:nth-child(4){ width:15%; }
+.uy-tbl thead th:nth-child(5){ width:25%; }
+.uy-tbl tbody td{
+  padding:12px 4px; text-align:center; vertical-align:middle;
+  border-top:1px solid var(--line-soft);
+  color:var(--ink); font-weight:600;
+}
+.uy-tbl tbody tr:nth-child(even) td{ background:#F7F3EA; }
+.uy-tbl td.t-name{
+  font-weight:800; color:#1E2A25; font-size:12.5px;
+  background:#F0ECE0;
+}
+.uy-tbl td.t-name small{
+  display:block; font-size:10.5px; font-weight:600; color:var(--sub); margin-top:1px;
+}
+.uy-tbl td strong{ display:block; font-weight:800; color:var(--green); font-size:12.5px; }
+.uy-tbl td small{ display:block; font-size:10.5px; color:var(--sub); font-weight:600; margin-top:1px; }
+
+/* TIP 박스 */
+.uy-tip{
+  margin-top:12px; padding:13px 15px;
+  background:#FBF2EE; border:1px solid #EBD6CD; border-left:4px solid #C6715B;
+  border-radius:14px; font-size:13.5px; line-height:1.62; color:#4A3A34;
+}
+.uy-tip strong{ color:#8F4330; font-weight:800; }
+
+/* 동시 사용 간격 표 */
+.uy-gap-grid{ display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:10px; }
+.uy-gap-card{
+  padding:13px 12px; border-radius:14px;
+  background:var(--card); border:1px solid var(--line-soft);
+  text-align:center;
+}
+.uy-gap-card span{ display:block; font-size:12.5px; color:var(--sub); font-weight:600; }
+.uy-gap-card strong{ display:block; margin-top:3px; font-size:17px; font-weight:800; color:var(--green); }
+
+/* Q&A 아코디언 */
+.uy-faq{ display:flex; flex-direction:column; gap:9px; }
+.uy-qa{
+  background:var(--card); border:1px solid var(--line-soft);
+  border-radius:14px; overflow:hidden;
+}
+.uy-qa summary{
+  list-style:none; cursor:pointer;
+  padding:14px 16px; min-height:52px;
+  display:flex; align-items:center; justify-content:space-between; gap:10px;
+  font-size:14.5px; font-weight:800; color:#1E2A25; line-height:1.45;
+  -webkit-tap-highlight-color:transparent;
+}
+.uy-qa summary::-webkit-details-marker{ display:none; }
+.uy-qa summary::after{
+  content:"▾"; flex:0 0 auto; font-size:14px; color:var(--tan);
+  transition:transform .18s ease;
+}
+.uy-qa[open] summary::after{ transform:rotate(180deg); }
+.uy-qa-body{
+  padding:0 16px 14px;
+  font-size:13.5px; line-height:1.68; color:var(--body-text);
+  border-top:1px solid var(--line-soft);
+  padding-top:12px;
+}
+.uy-qa-body strong{ color:var(--green); font-weight:800; }
 
 /* 05 유의사항 */
 .uy-warn{
@@ -378,11 +443,11 @@ button{ font:inherit; }
   </header>
 
   <figure class="uy-product">
-    <img src="uyuni-stone.png" width="590" height="520" alt="코나피딜 우유니스톤 세럼 케어 키트 — 스위퍼 60ml · 부스터 8g · 어플리케이터" decoding="async">
+    <img src="uyuni-stone.png" width="590" height="520" alt="코나피딜 우유니스톤 세럼 케어 키트 — 어플리케이터 · 부스터 8g · 스위퍼 60ml" decoding="async">
     <figcaption class="uy-chips" style="margin:12px 0 0;">
-      <span class="uy-chip">스위퍼 60ml</span>
-      <span class="uy-chip">부스터 8g</span>
       <span class="uy-chip">어플리케이터</span>
+      <span class="uy-chip">부스터 8g</span>
+      <span class="uy-chip">스위퍼 60ml</span>
     </figcaption>
   </figure>
 
@@ -391,78 +456,174 @@ button{ font:inherit; }
     <p>같은 제품이라도 피부 타입에 따라 사용 주기·적용 시간·부스터 양이 달라져요<br>아래 기준을 지키고, 사용 후에는 <strong>충분한 수분과 보습</strong>으로 마무리해 주세요</p>
   </aside>
 
-  <!-- ═══ 01 주요 성분 & 임상 수치 ═══ -->
+  <!-- ═══ 01 사용 방법 6단계 ═══ -->
   <section class="uy-section" aria-labelledby="uy-s01">
     <div class="uy-sec-head">
-      <span class="uy-sec-kicker" aria-hidden="true">INGREDIENTS</span>
-      <h2 class="uy-sec-title" id="uy-s01">주요 성분 &amp; 임상 수치</h2>
+      <span class="uy-sec-kicker" aria-hidden="true">HOW TO USE</span>
+      <h2 class="uy-sec-title" id="uy-s01">사용 방법 6단계</h2>
     </div>
 
     <div class="uy-stack">
-      <article class="uy-card">
-        <div class="uy-ing-head">
-          <span class="uy-pill">BOOSTER · 8g</span>
-          <h3>우유니 사막 소금</h3>
+      <article class="uy-step">
+        <div class="uy-step-num" aria-hidden="true">01</div>
+        <div class="uy-step-body">
+          <h3>로션폴리싱 · 겔폴리싱 세안</h3>
+          <p>로션폴리싱과 겔폴리싱으로 피부를 깨끗하게 세안해요</p>
         </div>
-        <p class="uy-ing-desc">볼리비아 우유니 고지대에서만 채취되는 천연 미네랄 소금이에요</p>
-        <ul class="uy-list">
-          <li>피부 표면을 부드럽게 정돈</li>
-          <li>피부 장벽 강화 · 수분 증발 억제</li>
-          <li>모공 딥클렌징 · 붓기와 염증 완화</li>
-        </ul>
+      </article>
+      <article class="uy-step">
+        <div class="uy-step-num" aria-hidden="true">02</div>
+        <div class="uy-step-body">
+          <h3>겔스타터(토너) 흡수</h3>
+          <p>세안 후 겔스타터를 충분히 흡수시켜요</p>
+        </div>
+      </article>
+      <article class="uy-step">
+        <div class="uy-step-num" aria-hidden="true">03</div>
+        <div class="uy-step-body">
+          <h3>우유니스톤 믹싱 · 도포</h3>
+          <p>피부 타입에 맞게 우유니스톤 적당량을 믹싱한 뒤 <strong>어플리케이터로 피부에 가볍게 도포</strong>해요</p>
+        </div>
+      </article>
+      <article class="uy-step">
+        <div class="uy-step-num" aria-hidden="true">04</div>
+        <div class="uy-step-body">
+          <h3>미온수 세안</h3>
+          <p>적용 시간이 지난 후 미온수로 가볍게 세안해요</p>
+        </div>
+      </article>
+      <article class="uy-step">
+        <div class="uy-step-num" aria-hidden="true">05</div>
+        <div class="uy-step-body">
+          <h3>겔스타터 pH 밸런스</h3>
+          <p>겔스타터를 도포해 <strong>pH 밸런스(약산성 상태)</strong>를 유지해요</p>
+        </div>
+      </article>
+      <article class="uy-step">
+        <div class="uy-step-num" aria-hidden="true">06</div>
+        <div class="uy-step-body">
+          <h3>크림 즉시 도포</h3>
+          <p>크림을 즉시 충분히 도포해 수분감을 더하고 피부 탈수를 방지해요</p>
+        </div>
       </article>
 
-      <article class="uy-card">
-        <div class="uy-ing-head">
-          <span class="uy-pill">SWEEPER · 60ml</span>
-          <h3>콜로이달 설퍼 (미세 설파)</h3>
-        </div>
-        <p class="uy-ing-desc">피부 각질과 피지를 조절하는 설퍼 콜로이드예요</p>
-        <ul class="uy-list">
-          <li>피부 장벽에 중요한 미네랄 성분 '황'을 안정화</li>
-          <li>여드름균 번식 억제 · 각질 정리</li>
-          <li>염증 매개체 완화 · 항염 작용</li>
-        </ul>
-      </article>
+      <div class="uy-tip">
+        <strong>TIP · 바디 케어 활용</strong><br>
+        얼굴뿐 아니라 팔, 다리 등에도 부드럽게 마사지하듯 사용하면 피부 자극을 줄이고 매끈한 세정감을 느낄 수 있어요
+      </div>
 
       <figure class="uy-fig">
-        <img src="uyuni-check01.jpg" width="840" height="1080" alt="Check Point 01 — 미네랄 솔트 & 미세 설파: 우유니 소금과 콜로이달 설퍼 성분 설명" loading="lazy" decoding="async">
-        <figcaption>Check Point 01 · 미네랄 솔트와 미세 설파</figcaption>
+        <img src="uyuni-mix.jpg" width="840" height="1050" alt="유리볼에 스위퍼 젤과 부스터 파우더를 담고 어플리케이터로 섞는 실제 믹싱 모습" loading="lazy" decoding="async">
+        <figcaption>스위퍼에 부스터를 넣고 어플리케이터로 가볍게 섞어요</figcaption>
       </figure>
 
-      <article class="uy-stat">
-        <p class="uy-stat-label">우유니스톤 2회 사용 후 · 모공 부위 피부결 거칠기 개선</p>
-        <div class="uy-stat-row">
-          <div class="uy-stat-cell"><span>스위퍼 단독</span><strong>61.2%</strong></div>
-          <div class="uy-stat-cell uy-hi"><span>스위퍼 + 부스터</span><strong>130.3%</strong></div>
-        </div>
-      </article>
-
-      <article class="uy-stat">
-        <p class="uy-stat-label">우유니스톤 1회 사용 직후 · 피부 각질 감소율</p>
-        <div class="uy-stat-row">
-          <div class="uy-stat-cell uy-hi"><span>각질 감소율</span><strong>97.63%</strong></div>
-          <div class="uy-stat-cell"><span>피부 각질도</span><strong class="uy-sm">10.01 → 0.24</strong></div>
-        </div>
-      </article>
-
       <figure class="uy-fig">
-        <img src="uyuni-check02.jpg" width="840" height="1080" alt="Check Point 02 — 즉각 개선되는 피부결: BEFORE/AFTER 피부 결 거칠기 비교, 스위퍼 단독 61.2% / 스위퍼+부스터 130.3%" loading="lazy" decoding="async">
-        <figcaption>Check Point 02 · 피부결 거칠기 개선 (BEFORE / AFTER)</figcaption>
-      </figure>
-
-      <figure class="uy-fig">
-        <img src="uyuni-check03.jpg" width="840" height="1080" alt="Check Point 03 — 즉각 개선되는 피부 각질: 1회 사용 직후 피부 각질 감소율 97.63%, BEFORE/AFTER 비교" loading="lazy" decoding="async">
-        <figcaption>Check Point 03 · 1회 사용 직후 각질 감소 (BEFORE / AFTER)</figcaption>
+        <img src="uyuni-tray.jpg" width="840" height="1050" alt="흰 트레이 위에 스위퍼, 부스터, 어플리케이터와 믹싱된 젤 제형" loading="lazy" decoding="async">
+        <figcaption>믹싱이 끝나면 윤기 있는 젤 제형이 완성돼요</figcaption>
       </figure>
     </div>
   </section>
 
-  <!-- ═══ 02 이런 피부에 추천해요 ═══ -->
+  <!-- ═══ 02 피부 타입별 사용량 & 주기 ═══ -->
   <section class="uy-section" aria-labelledby="uy-s02">
     <div class="uy-sec-head">
+      <span class="uy-sec-kicker" aria-hidden="true">TYPE GUIDE</span>
+      <h2 class="uy-sec-title" id="uy-s02">피부 타입별 사용량 &amp; 주기</h2>
+    </div>
+
+    <p class="uy-ing-desc" style="margin:0 2px 12px;">1제(스위퍼)는 모두 10ml, 2제(부스터)는 스냅 수로 조절해요</p>
+
+    <div class="uy-table-wrap">
+      <table class="uy-tbl">
+        <thead>
+          <tr>
+            <th>피부 타입</th>
+            <th>주기</th>
+            <th>시간</th>
+            <th>스위퍼</th>
+            <th>부스터</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="t-name">민감성<small>예민 피부</small></td>
+            <td>주 1회</td>
+            <td>5분</td>
+            <td><strong>10ml</strong></td>
+            <td><strong>5스냅</strong><small>약 0.3g</small></td>
+          </tr>
+          <tr>
+            <td class="t-name">지성</td>
+            <td>주 1~2회</td>
+            <td>10~15분</td>
+            <td><strong>10ml</strong></td>
+            <td><strong>10~15스냅</strong><small>약 0.5g</small></td>
+          </tr>
+          <tr>
+            <td class="t-name">문제성<small>화농성 여드름</small></td>
+            <td>주 2~3회</td>
+            <td>20분</td>
+            <td><strong>10ml</strong></td>
+            <td><strong>20스냅</strong><small>약 1g</small></td>
+          </tr>
+          <tr>
+            <td class="t-name">블랙 ·<br>화이트헤드</td>
+            <td>주 1~2회</td>
+            <td>10~15분</td>
+            <td><strong>10ml</strong></td>
+            <td><strong>10~15스냅</strong><small>약 0.5g</small></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ═══ 03 동시 사용 간격 · 보관 · 유의사항 ═══ -->
+  <section class="uy-section" aria-labelledby="uy-s03">
+    <div class="uy-sec-head">
+      <span class="uy-sec-kicker" aria-hidden="true">CARE &amp; CAUTION</span>
+      <h2 class="uy-sec-title" id="uy-s03">동시 사용 간격 · 보관 · 유의사항</h2>
+    </div>
+
+    <div class="uy-card">
+      <h3 style="margin:0; font-size:15px; font-weight:800; color:#1E2A25;">세멘시트 · 루티너 · 우유니스톤 동시 사용 시 간격</h3>
+      <div class="uy-gap-grid">
+        <div class="uy-gap-card"><span>두꺼운 피부</span><strong>3~5일</strong></div>
+        <div class="uy-gap-card"><span>얇고 예민한 피부</span><strong>10~14일</strong></div>
+      </div>
+    </div>
+
+    <div class="uy-card" style="margin-top:12px;">
+      <h3 style="margin:0 0 8px; font-size:15px; font-weight:800; color:#1E2A25;">보관 방법</h3>
+      <ul class="uy-list">
+        <li>직사광선을 피하고 서늘한 곳에 보관해요</li>
+        <li>밀봉 상태에서 제조일로부터 최대 2년, <strong>개봉 후에는 6개월 이내</strong> 사용 권장해요</li>
+        <li>어린이 손이 닿지 않는 곳에 보관해요</li>
+        <li>사용 후에는 반드시 밀봉해서 보관해요</li>
+        <li>고온 및 습기가 많은 환경에서는 품질이 변질될 수 있으니 주의해요</li>
+      </ul>
+    </div>
+
+    <div class="uy-warn" style="margin-top:12px;">
+      <ol class="uy-cautions">
+        <li><strong>민감한 피부</strong>라면 5스냅(부스터 양)으로 먼저 시작해 보시길 권장해요</li>
+        <li>사용 후 <strong>충분한 수분과 보습</strong>을 채워 주세요</li>
+        <li>열이 많아 빠르게 말라 피부 자극이 있는 경우 <strong>랩핑 가능</strong></li>
+        <li>부분 케어 시에는 소량만 적용 가능해요 (예: 블랙헤드)</li>
+        <li>예민·건조 피부는 과도한 탈수로 따가움·붉은기가 유발될 수 있어요 → <strong>2제(부스터) 사용량을 조절</strong>해 주세요</li>
+        <li>소금은 금속 용기나 펌프에 부식 위험이 있어요 (<strong>타 용기 보관 금지</strong>)</li>
+        <li>사전 혼합하여 다량·장기간 보관하는 것은 불가해요</li>
+        <li>피부에 바르고 남은 제품은 <strong>바로 폐기</strong>해 주세요</li>
+        <li>피부 타입에 따라 사용 방법이 달라지므로 <strong>전문가 코칭 후 사용</strong>하시길 권장해요</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ═══ 04 이런 피부에 추천해요 ═══ -->
+  <section class="uy-section" aria-labelledby="uy-s04">
+    <div class="uy-sec-head">
       <span class="uy-sec-kicker" aria-hidden="true">RECOMMENDED</span>
-      <h2 class="uy-sec-title" id="uy-s02">이런 피부에 추천해요</h2>
+      <h2 class="uy-sec-title" id="uy-s04">이런 피부에 추천해요</h2>
     </div>
 
     <ol class="uy-recs">
@@ -525,155 +686,114 @@ button{ font:inherit; }
     <div class="uy-gallery">
       <figure class="uy-shot">
         <img src="uyuni-pack-cloth.jpg" width="840" height="1050" alt="스위퍼 60ml, 부스터 8g, 어플리케이터 실물 구성" loading="lazy" decoding="async">
-        <figcaption>스위퍼 · 부스터 · 어플리케이터</figcaption>
+        <figcaption>어플리케이터 · 부스터 · 스위퍼</figcaption>
       </figure>
       <figure class="uy-shot">
         <img src="uyuni-pack-marble.jpg" width="840" height="1050" alt="스위퍼와 부스터 실물 클로즈업" loading="lazy" decoding="async">
-        <figcaption>스위퍼 · 부스터 실물</figcaption>
+        <figcaption>부스터 · 스위퍼 실물</figcaption>
       </figure>
     </div>
   </section>
 
-  <!-- ═══ 03 사용 방법 5단계 ═══ -->
-  <section class="uy-section" aria-labelledby="uy-s03">
-    <div class="uy-sec-head">
-      <span class="uy-sec-kicker" aria-hidden="true">HOW TO USE</span>
-      <h2 class="uy-sec-title" id="uy-s03">사용 방법 5단계</h2>
-    </div>
-
-    <div class="uy-stack">
-      <article class="uy-step">
-        <div class="uy-step-num" aria-hidden="true">01</div>
-        <div class="uy-step-body">
-          <h3>겔스타터(토너) 흡수</h3>
-          <p>세안 후 겔스타터(토너)를 충분히 흡수시켜요</p>
-        </div>
-      </article>
-      <article class="uy-step">
-        <div class="uy-step-num" aria-hidden="true">02</div>
-        <div class="uy-step-body">
-          <h3>우유니스톤 믹싱 · 도포</h3>
-          <p>피부 타입에 맞게 우유니스톤 적당량을 믹싱한 뒤 <strong>어플리케이터로 피부에 가볍게 도포</strong>해요</p>
-        </div>
-      </article>
-      <article class="uy-step">
-        <div class="uy-step-num" aria-hidden="true">03</div>
-        <div class="uy-step-body">
-          <h3>미온수 세안</h3>
-          <p>적용 시간이 지난 후 미온수로 가볍게 세안해요</p>
-        </div>
-      </article>
-      <article class="uy-step">
-        <div class="uy-step-num" aria-hidden="true">04</div>
-        <div class="uy-step-body">
-          <h3>겔스타터 pH 밸런스</h3>
-          <p>겔스타터를 도포해 <strong>pH 밸런스(약산성 상태)</strong>를 맞춰줘요</p>
-        </div>
-      </article>
-      <article class="uy-step">
-        <div class="uy-step-num" aria-hidden="true">05</div>
-        <div class="uy-step-body">
-          <h3>크림 충분히 도포</h3>
-          <p>크림(영양크림류)을 충분히 도포해 피부 탈수를 방지해요</p>
-        </div>
-      </article>
-
-      <figure class="uy-fig">
-        <img src="uyuni-mix.jpg" width="840" height="1050" alt="유리볼에 스위퍼 젤과 부스터 파우더를 담고 어플리케이터로 섞는 실제 믹싱 모습" loading="lazy" decoding="async">
-        <figcaption>스위퍼에 부스터를 넣고 어플리케이터로 가볍게 섞어요</figcaption>
-      </figure>
-
-      <figure class="uy-fig">
-        <img src="uyuni-tray.jpg" width="840" height="1050" alt="흰 트레이 위에 스위퍼, 부스터, 어플리케이터와 믹싱된 젤 제형" loading="lazy" decoding="async">
-        <figcaption>믹싱이 끝나면 윤기 있는 젤 제형이 완성돼요</figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <!-- ═══ 04 피부 타입별 사용량 & 주기 ═══ -->
-  <section class="uy-section" aria-labelledby="uy-s04">
-    <div class="uy-sec-head">
-      <span class="uy-sec-kicker" aria-hidden="true">TYPE GUIDE</span>
-      <h2 class="uy-sec-title" id="uy-s04">피부 타입별 사용량 &amp; 주기</h2>
-    </div>
-
-    <p class="uy-ing-desc" style="margin:0 2px 12px;">스위퍼는 모든 피부 타입에서 10ml로 같고, 부스터는 그라인더를 돌린 바퀴 수로 양을 조절해요 (1바퀴 = 약 0.1g)</p>
-
-    <div class="uy-stack">
-      <article class="uy-type">
-        <div class="uy-type-head">
-          <span class="uy-type-num" aria-hidden="true">01</span>
-          <h3 class="uy-type-name">예민 피부</h3>
-        </div>
-        <dl class="uy-type-grid">
-          <div><dt>사용 주기</dt><dd>주 1회</dd></div>
-          <div><dt>적용 시간</dt><dd>5분</dd></div>
-          <div><dt>스위퍼 용량</dt><dd>10ml</dd></div>
-          <div><dt>부스터 용량</dt><dd>약 0.3g<small>그라인더 2.5바퀴</small></dd></div>
-        </dl>
-      </article>
-
-      <article class="uy-type">
-        <div class="uy-type-head">
-          <span class="uy-type-num" aria-hidden="true">02</span>
-          <h3 class="uy-type-name">지성 피부</h3>
-        </div>
-        <dl class="uy-type-grid">
-          <div><dt>사용 주기</dt><dd>주 1~2회</dd></div>
-          <div><dt>적용 시간</dt><dd>10~15분</dd></div>
-          <div><dt>스위퍼 용량</dt><dd>10ml</dd></div>
-          <div><dt>부스터 용량</dt><dd>약 0.5g<small>그라인더 5~7.5바퀴</small></dd></div>
-        </dl>
-      </article>
-
-      <article class="uy-type">
-        <div class="uy-type-head">
-          <span class="uy-type-num" aria-hidden="true">03</span>
-          <h3 class="uy-type-name">비화농성 여드름 피부</h3>
-        </div>
-        <dl class="uy-type-grid">
-          <div><dt>사용 주기</dt><dd>주 2회</dd></div>
-          <div><dt>적용 시간</dt><dd>10~15분</dd></div>
-          <div><dt>스위퍼 용량</dt><dd>10ml</dd></div>
-          <div><dt>부스터 용량</dt><dd>약 0.5g<small>그라인더 5~7.5바퀴</small></dd></div>
-        </dl>
-      </article>
-
-      <article class="uy-type">
-        <div class="uy-type-head">
-          <span class="uy-type-num" aria-hidden="true">04</span>
-          <h3 class="uy-type-name">화농성 여드름 피부</h3>
-        </div>
-        <dl class="uy-type-grid">
-          <div><dt>사용 주기</dt><dd>주 2~3회</dd></div>
-          <div><dt>적용 시간</dt><dd>20분</dd></div>
-          <div><dt>스위퍼 용량</dt><dd>10ml</dd></div>
-          <div><dt>부스터 용량</dt><dd>약 1g<small>그라인더 10바퀴</small></dd></div>
-        </dl>
-      </article>
-    </div>
-  </section>
-
-  <!-- ═══ 05 꼭 확인해 주세요 ═══ -->
+  <!-- ═══ 05 주요 성분 & 체크포인트 ═══ -->
   <section class="uy-section" aria-labelledby="uy-s05">
     <div class="uy-sec-head">
-      <span class="uy-sec-kicker" aria-hidden="true">CAUTION</span>
-      <h2 class="uy-sec-title" id="uy-s05">꼭 확인해 주세요</h2>
+      <span class="uy-sec-kicker" aria-hidden="true">CHECK POINT</span>
+      <h2 class="uy-sec-title" id="uy-s05">주요 성분 &amp; 체크포인트</h2>
     </div>
 
-    <div class="uy-warn">
-      <ol class="uy-cautions">
-        <li><strong>민감한 피부</strong>라면 5스냅(부스터 양)으로 먼저 시작해 보시길 권장해요</li>
-        <li>사용 후 <strong>충분한 수분과 보습</strong>을 채워 주세요</li>
-        <li>개봉 후에는 각각 <strong>6개월 이내</strong>에 사용하는 것을 권장해요</li>
-        <li>열이 많아 빠르게 말라 피부 자극이 있는 경우 <strong>랩핑 가능</strong></li>
-        <li>부분 케어 시에는 소량만 적용 가능해요 (예: 블랙헤드)</li>
-        <li>예민·건조 피부는 과도한 탈수로 따가움·붉은기가 유발될 수 있어요 → <strong>2제(부스터) 사용량을 조절</strong>해 주세요</li>
-        <li>소금은 금속 용기나 펌프에 부식 위험이 있어요 (<strong>타 용기 보관 금지</strong>)</li>
-        <li>사전 혼합하여 다량·장기간 보관하는 것은 불가해요</li>
-        <li>피부에 바르고 남은 제품은 <strong>바로 폐기</strong>해 주세요</li>
-        <li>피부 타입에 따라 사용 방법이 달라지므로 <strong>전문가 코칭 후 사용</strong>하시길 권장해요</li>
-      </ol>
+    <div class="uy-stack">
+      <article class="uy-card">
+        <div class="uy-ing-head">
+          <span class="uy-pill">BOOSTER · 8g</span>
+          <h3>우유니 사막 소금</h3>
+        </div>
+        <p class="uy-ing-desc">볼리비아 우유니 고지대에서만 채취되는 천연 미네랄 소금이에요</p>
+        <ul class="uy-list">
+          <li>피부 표면을 부드럽게 정돈</li>
+          <li>피부 장벽 강화 · 수분 증발 억제</li>
+          <li>모공 딥클렌징 · 붓기와 염증 완화</li>
+        </ul>
+      </article>
+
+      <article class="uy-card">
+        <div class="uy-ing-head">
+          <span class="uy-pill">SWEEPER · 60ml</span>
+          <h3>콜로이달 설퍼 (미세 설파)</h3>
+        </div>
+        <p class="uy-ing-desc">피부 각질과 피지를 조절하는 설퍼 콜로이드예요</p>
+        <ul class="uy-list">
+          <li>피부 장벽에 중요한 미네랄 성분 '황'을 안정화</li>
+          <li>여드름균 번식 억제 · 각질 정리</li>
+          <li>염증 매개체 완화 · 항염 작용</li>
+        </ul>
+      </article>
+
+      <figure class="uy-fig">
+        <img src="uyuni-check01.jpg" width="840" height="1080" alt="Check Point 01 — 미네랄 솔트 & 미세 설파: 우유니 소금과 콜로이달 설퍼 성분 설명" loading="lazy" decoding="async">
+        <figcaption>Check Point 01 · 미네랄 솔트와 미세 설파</figcaption>
+      </figure>
+
+      <article class="uy-stat">
+        <p class="uy-stat-label">우유니스톤 2회 사용 후 · 모공 부위 피부결 거칠기 개선</p>
+        <div class="uy-stat-row">
+          <div class="uy-stat-cell"><span>스위퍼 단독</span><strong>61.2%</strong></div>
+          <div class="uy-stat-cell uy-hi"><span>스위퍼 + 부스터</span><strong>130.3%</strong></div>
+        </div>
+      </article>
+
+      <article class="uy-stat">
+        <p class="uy-stat-label">우유니스톤 1회 사용 직후 · 피부 각질 감소율</p>
+        <div class="uy-stat-row">
+          <div class="uy-stat-cell uy-hi"><span>각질 감소율</span><strong>97.63%</strong></div>
+          <div class="uy-stat-cell"><span>피부 각질도</span><strong class="uy-sm">10.01 → 0.24</strong></div>
+        </div>
+      </article>
+
+      <figure class="uy-fig">
+        <img src="uyuni-check02.jpg" width="840" height="1080" alt="Check Point 02 — 즉각 개선되는 피부결" loading="lazy" decoding="async">
+        <figcaption>Check Point 02 · 피부결 거칠기 개선 (BEFORE / AFTER)</figcaption>
+      </figure>
+
+      <figure class="uy-fig">
+        <img src="uyuni-check03.jpg" width="840" height="1080" alt="Check Point 03 — 즉각 개선되는 피부 각질" loading="lazy" decoding="async">
+        <figcaption>Check Point 03 · 1회 사용 직후 각질 감소 (BEFORE / AFTER)</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ═══ 06 자주 묻는 질문 Q&A ═══ -->
+  <section class="uy-section" aria-labelledby="uy-s06">
+    <div class="uy-sec-head">
+      <span class="uy-sec-kicker" aria-hidden="true">Q &amp; A</span>
+      <h2 class="uy-sec-title" id="uy-s06">자주 묻는 질문</h2>
+    </div>
+
+    <div class="uy-faq">
+      <details class="uy-qa">
+        <summary>우유니 스톤은 어떤 피부 타입에 적합한가요?</summary>
+        <div class="uy-qa-body">우유니 스톤은 <strong>과잉 피지, 트러블, 각질, 모공</strong> 고민이 있는 피부에 적합하며 <strong>지성·복합성·민감성 피부 모두</strong> 사용할 수 있도록 설계됐어요<br><br>특히 메이크업이 잘 무너지는 유분 피부나 트러블로 고민하는 분들께 효과적이에요</div>
+      </details>
+
+      <details class="uy-qa">
+        <summary>우유니 스톤은 예민한 피부도 사용할 수 있나요?</summary>
+        <div class="uy-qa-body">인체적용시험에서 <strong>자극감이 거의 없는 저자극 케어 제품</strong>으로 확인됐고, 콜로이달 설퍼와 미세 소금 입자로 민감 피부에도 순하게 사용할 수 있어요<br><br>단, <strong>처음엔 소금양(부스터)과 도포 시간을 줄여</strong> 테스트한 뒤 점차 조절해 주세요</div>
+      </details>
+
+      <details class="uy-qa">
+        <summary>우유니 스톤은 눈가나 입가에도 사용할 수 있나요?</summary>
+        <div class="uy-qa-body">눈가나 입가 등 예민한 부위는 피해서 사용해 주세요<br>도포할 때는 <strong>눈 아래 1~2cm 이상 띄운 상태</strong>에서 발라 주세요</div>
+      </details>
+
+      <details class="uy-qa">
+        <summary>우유니 스톤은 청소년이나 임산부도 사용할 수 있나요?</summary>
+        <div class="uy-qa-body">청소년은 사용 가능해요<br>임산부는 <strong>피부 반응이 예민해질 수 있어 사용 전 상담 또는 패치 테스트</strong>를 권장해요</div>
+      </details>
+
+      <details class="uy-qa">
+        <summary>우유니 스톤 사용 후 각질이 일어날 수 있나요?</summary>
+        <div class="uy-qa-body">사용 후 각질이 눈에 보일 수 있지만, 이는 <strong>피부가 스스로 각질을 정돈하면서 자연스럽게 일어나는 신호</strong>예요<br>무리하게 밀어내기보단 충분한 보습과 진정으로 케어해 주세요</div>
+      </details>
     </div>
   </section>
 
