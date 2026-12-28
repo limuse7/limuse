@@ -170,6 +170,7 @@ button{ font:inherit; }
 
 /* ── 섹션 ─────────────────────────────── */
 .rt-section{ margin-top:30px; }
+.rt-sec-title.is-red, .rt-sec-kicker.is-red{ color:#A83A3A; }
 .rt-sec-head{
   display:flex; align-items:center; gap:7px;
   padding-bottom:8px; margin:0 2px 12px;
@@ -222,6 +223,7 @@ button{ font:inherit; }
   background:var(--panel);
 }
 .rt-recipe-duo img{ display:block; height:116px; width:auto; max-width:42%; object-fit:contain; }
+.rt-recipe-duo img.rt-img-sm{ height:58px; }
 .rt-recipe-duo .rt-plus{ font-size:16px; padding-bottom:22px; }
 .rt-recipe-combo{
   display:block; font-size:13.5px; font-weight:700; color:var(--tan);
@@ -620,8 +622,8 @@ button{ font:inherit; }
   <!-- ═══ 02 이런 분께 추천해요 ═══ -->
   <section class="rt-section" aria-labelledby="rg-s02">
     <div class="rt-sec-head">
-      <span class="rt-sec-kicker" aria-hidden="true">✦</span>
-      <h2 class="rt-sec-title" id="rg-s02">이런 분께 추천해요</h2>
+      <span class="rt-sec-kicker is-red" aria-hidden="true">✦</span>
+      <h2 class="rt-sec-title is-red" id="rg-s02">이런 분께 추천해요</h2>
     </div>
     <ol class="rt-recs">
       <li class="rt-rec"><span class="rt-rec-num" aria-hidden="true">01</span>
