@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#F8F4EC">
+<title>물광팩 사용 가이드 | 리뮤즈</title>
+<link rel="canonical" href="https://limuse7.github.io/limuse/routiner-glow.html">
+<meta name="description" content="세멘잘라이트 7:1로 시작해 3:1로 적응하는 루티너 물광팩 사용법과 주의사항">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="리뮤즈 에스테틱 (LIMUSE)">
+<meta property="og:title" content="물광팩 사용 가이드 | 리뮤즈">
+<meta property="og:description" content="세멘잘라이트 7:1로 시작해 3:1로 적응하는 루티너 물광팩 사용법과 주의사항">
+<meta property="og:url" content="https://limuse7.github.io/limuse/routiner-glow.html">
+<meta property="og:image" content="https://limuse7.github.io/limuse/og-routiner-glow.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="물광팩 사용 가이드">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="물광팩 사용 가이드 | 리뮤즈">
+<meta name="twitter:description" content="세멘잘라이트 7:1로 시작해 3:1로 적응하는 루티너 물광팩 사용법과 주의사항">
+<meta name="twitter:image" content="https://limuse7.github.io/limuse/og-routiner-glow.jpg">
+<!--
+  리뮤즈 에스테틱(LIMUSE) · 물광팩 사용 가이드 · GitHub Pages: routiner-glow.html
+  - mini-apps/limuse-homecare-index/index.html 의 #view-routiner-glow 와 같은 본문 (빌더: scripts/build-routiner.py)
+  - 이미지: 같은 폴더의 routiner.png · mangca-lotion.png · cemenzal-light.png · superjection-cream.png · routiner-*-photo.jpg
+  - 공유 미리보기: og-routiner-glow.jpg (1200×630)
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,600&family=Hahmlet:wght@600;800&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css">
+<style>
+
+:root{
+  color-scheme: light;
+  --bg:#F8F4EC;
+  --bg-top:#F7F6F1;
+  --card-warm:#F4F0E7;
+  --card:#FCFBF6;
+  --card-white:#FCFCF8;
+  --panel:#F0ECE0;
+  --pill-green:#E4E8E4;
+  --green:#1F3A31;
+  --green-cta:#1C3C31;
+  --green-text:#33453D;
+  --ink:#232623;
+  --sub:#605F58;
+  --body-text:#5E5F58;
+  --tan:#7E6642;
+  --tan-deco:#98805A;
+  --line:#E4DFD3;
+  --line-soft:#E8E3D8;
+  --line-head:#DAD4C8;
+  --cream:#F8F4EC;
+  --ratio-bg:#EEF2ED;
+  --ratio-line:#CBD8CF;
+  --warn-bg:#F7EBE5;
+  --warn-line:#EBD5CA;
+  --warn-bar:#96503C;
+  --warn-text:#8B4634;
+}
+*,*::before,*::after{ box-sizing:border-box; }
+html{ -webkit-text-size-adjust:100%; background:var(--bg); }
+body.rt-page{
+  margin:0; min-height:100vh;
+  background:linear-gradient(180deg, var(--bg-top) 0, var(--bg) 180px);
+  background-color:var(--bg);
+  color:var(--ink);
+  font-family:"Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  font-size:15px; line-height:1.68; letter-spacing:-.01em;
+  -webkit-font-smoothing:antialiased;
+  padding:16px 16px calc(38px + env(safe-area-inset-bottom));
+  word-break:keep-all;
+  overflow-wrap:anywhere;
+}
+a{ color:inherit; }
+button{ font:inherit; }
+.rt-main{ max-width:460px; margin:0 auto; }
+
+/* ── 상단 헤더 ─────────────────────────── */
+.rt-hero{ text-align:center; padding:10px 4px 0; }
+.rt-brand{
+  margin:0;
+  font-family:"Bodoni Moda", "Hahmlet", Georgia, serif;
+  font-size:20px; font-weight:600; letter-spacing:.38em; padding-left:.38em;
+  color:var(--green); line-height:1.25;
+}
+.rt-hero-pill{
+  display:inline-block; margin:14px 0 0; padding:5px 16px 4px;
+  border-radius:999px; background:var(--panel); color:var(--tan);
+  font-size:12.5px; font-weight:600; line-height:1.5; letter-spacing:.06em;
+}
+.rt-hero h1{
+  margin:14px 0 0;
+  font-size:clamp(26px, 7.4vw, 30px);
+  font-weight:800; letter-spacing:-.025em; line-height:1.3;
+  color:#1E2A25;
+}
+.rt-tagline{
+  margin:10px 0 0;
+  font-size:14.5px; line-height:1.55; color:var(--sub);
+  letter-spacing:-.01em;
+}
+.rt-hero-rule{
+  height:1px; border:0; margin:20px 2px 0;
+  background:var(--line-head);
+}
+
+/* ── 뒤로가기 ─────────────────────────── */
+.rt-backrow{ margin:0 0 4px; }
+.rt-back{
+  display:inline-flex; align-items:center; gap:4px;
+  min-height:44px; margin:0; padding:8px 15px 8px 11px;
+  border:1px solid var(--line-head); border-radius:999px;
+  background:var(--card-warm); color:var(--green-text);
+  font-size:13.5px; font-weight:800; letter-spacing:-.015em; line-height:1.35;
+  text-decoration:none; cursor:pointer; font-family:inherit;
+  -webkit-tap-highlight-color:transparent;
+  transition:background .15s ease, transform .12s ease;
+}
+.rt-back:hover{ background:#EFEADC; }
+.rt-back:active{ transform:scale(.97); }
+
+/* ── 제품 누끼 ─────────────────────────── */
+.rt-product{
+  margin:18px auto 0; padding:16px 12px 14px;
+  background:var(--card); border:1px solid var(--line-soft); border-radius:22px;
+}
+.rt-product > img{
+  display:block; width:100%; max-width:236px; height:auto; margin:0 auto;
+}
+.rt-duo{
+  display:flex; align-items:flex-end; justify-content:center; gap:12px;
+  padding:4px 0 2px;
+}
+.rt-duo img{ display:block; width:auto; height:196px; max-width:46%; object-fit:contain; }
+.rt-plus{
+  align-self:center; flex:0 0 auto;
+  font-family:"Hahmlet", Georgia, serif;
+  font-size:20px; font-weight:700; color:var(--tan); line-height:1;
+  padding-bottom:34px;
+}
+.rt-chips{
+  display:flex; justify-content:center; flex-wrap:wrap; gap:6px;
+  margin-top:12px;
+}
+.rt-chip{
+  display:inline-block; padding:5px 12px 4px; border-radius:999px;
+  background:var(--panel); color:var(--tan);
+  font-size:12px; font-weight:700; line-height:1.5; letter-spacing:-.005em;
+}
+
+/* ── 핵심 안내 ─────────────────────────── */
+.rt-intro{
+  margin-top:20px; padding:17px 18px 17px 20px;
+  background:var(--card-white);
+  border:1px solid var(--line-soft); border-left:5px solid var(--tan-deco);
+  border-radius:16px;
+}
+.rt-intro p{ margin:0; font-size:14.5px; line-height:1.72; color:var(--green-text); letter-spacing:-.015em; }
+.rt-intro p + p{ margin-top:10px; }
+.rt-intro strong{ font-weight:800; color:var(--green); }
+
+/* ── 섹션 ─────────────────────────────── */
+.rt-section{ margin-top:30px; }
+.rt-sec-head{
+  display:flex; align-items:center; gap:7px;
+  padding-bottom:8px; margin:0 2px 12px;
+  border-bottom:1.5px solid #D9CEBA;
+}
+.rt-sec-kicker{ font-size:16px; color:var(--tan); line-height:1; }
+.rt-sec-title{
+  margin:0; font-size:19px; font-weight:800;
+  color:var(--green); letter-spacing:-.025em; line-height:1.35;
+}
+.rt-stack{ display:flex; flex-direction:column; gap:12px; }
+.rt-card{
+  background:var(--card); border:1px solid var(--line-soft);
+  border-radius:18px; padding:18px;
+}
+.rt-pill{
+  display:inline-block; padding:4px 12px 3px; border-radius:999px;
+  background:var(--panel); color:var(--tan);
+  font-size:12px; font-weight:700; line-height:1.5; letter-spacing:.02em;
+  white-space:nowrap;
+}
+.rt-desc{ margin:0; font-size:14.5px; line-height:1.65; color:var(--body-text); letter-spacing:-.015em; }
+.rt-desc strong{ font-weight:800; color:var(--green); }
+.rt-subnote{ margin:10px 2px 0; font-size:12.5px; line-height:1.6; color:var(--sub); letter-spacing:-.01em; }
+
+/* ── 꿀조합 카드 (메인) ─────────────────── */
+.rt-recipes{ display:flex; flex-direction:column; gap:12px; }
+.rt-recipe{
+  display:block; width:100%; margin:0; padding:15px 15px 15px;
+  background:var(--card); border:1px solid var(--line-soft); border-radius:18px;
+  text-align:left; text-decoration:none; color:inherit; font-family:inherit;
+  cursor:pointer; -webkit-tap-highlight-color:transparent;
+  transition:transform .12s ease, box-shadow .15s ease, background .15s ease;
+}
+@media (hover:hover){ .rt-recipe:hover{ background:#FDFCF8; box-shadow:0 4px 14px rgba(60,50,30,.08); } }
+.rt-recipe:active{ transform:scale(.99); }
+.rt-recipe-top{ display:flex; align-items:center; gap:8px; }
+.rt-recipe-no{
+  flex:0 0 auto; width:24px; height:24px; border-radius:999px;
+  background:var(--pill-green); color:var(--green);
+  font-family:"Hahmlet", Georgia, serif; font-size:11.5px; font-weight:700;
+  display:inline-flex; align-items:center; justify-content:center; line-height:1;
+}
+.rt-recipe-name{
+  font-size:19px; font-weight:800; letter-spacing:-.025em; color:var(--green); line-height:1.35;
+}
+.rt-recipe-duo{
+  display:flex; align-items:flex-end; justify-content:center; gap:10px;
+  margin:10px 0 10px; padding:10px 8px 8px; border-radius:14px;
+  background:var(--panel);
+}
+.rt-recipe-duo img{ display:block; height:116px; width:auto; max-width:42%; object-fit:contain; }
+.rt-recipe-duo .rt-plus{ font-size:16px; padding-bottom:22px; }
+.rt-recipe-combo{
+  display:block; font-size:13.5px; font-weight:700; color:var(--tan);
+  letter-spacing:-.01em; line-height:1.5;
+}
+.rt-recipe-desc{
+  display:block; margin-top:3px; font-size:14px; line-height:1.6;
+  color:var(--body-text); letter-spacing:-.015em;
+}
+.rt-recipe-btn{
+  display:inline-flex; align-items:center; justify-content:center;
+  margin-top:11px; min-height:38px; padding:7px 16px;
+  border-radius:999px; background:var(--pill-green); color:var(--green);
+  font-size:13.5px; font-weight:800; letter-spacing:-.015em;
+}
+
+/* ── 추천 대상 ────────────────────────── */
+.rt-recs{ list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:8px; }
+.rt-rec{
+  display:flex; align-items:center; gap:11px;
+  padding:12px 14px; background:var(--card);
+  border:1px solid var(--line-soft); border-radius:14px;
+}
+.rt-rec-num{
+  flex:0 0 26px; width:26px; height:26px; border-radius:999px;
+  background:var(--panel); color:var(--tan);
+  font-family:"Hahmlet", Georgia, serif;
+  font-size:12.5px; font-weight:700;
+  display:flex; align-items:center; justify-content:center;
+}
+.rt-rec-body{ min-width:0; }
+.rt-rec-body strong{
+  display:block; font-size:14.5px; font-weight:800; color:var(--green);
+  line-height:1.4; letter-spacing:-.015em;
+}
+.rt-rec-body span{
+  display:block; font-size:13.5px; line-height:1.5; color:var(--body-text); letter-spacing:-.015em;
+}
+
+/* ── 성분 ─────────────────────────────── */
+.rt-ing-grid{ display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+.rt-ing{
+  padding:14px 13px 13px; background:var(--card);
+  border:1px solid var(--line-soft); border-radius:16px;
+}
+.rt-ing strong{
+  display:block; font-family:"Hahmlet", Georgia, serif;
+  font-size:15px; font-weight:800; color:var(--green);
+  letter-spacing:-.01em; line-height:1.35;
+}
+.rt-ing span{
+  display:block; margin-top:4px; font-size:13px; line-height:1.55;
+  color:var(--body-text); letter-spacing:-.015em;
+}
+
+/* ── 표 ───────────────────────────────── */
+.rt-table-wrap{
+  background:var(--card); border:1px solid var(--line-soft);
+  border-radius:16px; overflow:hidden;
+}
+.rt-tbl{
+  width:100%; border-collapse:collapse; table-layout:fixed;
+  font-size:13px; line-height:1.4;
+}
+.rt-tbl thead th{
+  background:var(--green); color:#F8F4EC;
+  padding:11px 4px; font-weight:800; font-size:12px;
+  text-align:center; letter-spacing:-.02em;
+}
+.rt-tbl tbody td{
+  padding:12px 5px; text-align:center; vertical-align:middle;
+  border-top:1px solid var(--line-soft);
+  background:#FCFBF6; color:var(--ink); font-weight:600;
+  letter-spacing:-.015em;
+}
+.rt-tbl td.t-name{
+  font-weight:800; color:#1E2A25; background:#F0ECE0;
+}
+.rt-tbl td strong{ display:block; font-weight:800; color:var(--green); font-size:13.5px; }
+.rt-tbl.rt-tbl-compare tbody td{
+  text-align:left; padding:11px 8px; font-size:11.5px; line-height:1.5;
+}
+.rt-tbl.rt-tbl-compare tbody td:first-child{
+  text-align:center; font-weight:800; color:#1E2A25; background:#F0ECE0;
+  padding:11px 3px; font-size:11.5px;
+}
+.rt-tbl.rt-tbl-compare td strong{ display:inline; font-size:11.5px; }
+
+/* ── 목록 메모 ─────────────────────────── */
+.rt-notes{ margin:11px 2px 0; padding:0; list-style:none; display:flex; flex-direction:column; gap:6px; }
+.rt-notes li{
+  position:relative; padding-left:12px;
+  font-size:13px; line-height:1.6; color:var(--sub); letter-spacing:-.01em;
+}
+.rt-notes li::before{
+  content:""; position:absolute; left:1px; top:8px;
+  width:4px; height:4px; border-radius:999px; background:#B9AC93;
+}
+.rt-notes strong{ color:var(--green-text); font-weight:700; }
+
+/* ── 사용 간격 ─────────────────────────── */
+.rt-gap-grid{ display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:10px; }
+.rt-gap-card{
+  padding:13px 12px; border-radius:14px;
+  background:var(--card); border:1px solid var(--line-soft);
+  text-align:center;
+}
+.rt-gap-card span{ display:block; font-size:12.5px; color:var(--sub); font-weight:600; }
+.rt-gap-card strong{ display:block; margin-top:3px; font-size:17px; font-weight:800; color:var(--green); }
+.rt-gap-title{
+  margin:0; font-size:15px; font-weight:800; color:#1E2A25; letter-spacing:-.015em;
+}
+
+/* ── 그림 ─────────────────────────────── */
+.rt-fig{ margin:0; }
+.rt-fig img{
+  display:block; width:100%; height:auto; border-radius:16px;
+  border:1px solid var(--line-soft); background:#FFFFFF;
+}
+
+/* ── 사용 순서 ─────────────────────────── */
+.rt-step{
+  display:flex; align-items:flex-start; gap:12px;
+  background:var(--card); border:1px solid var(--line-soft);
+  border-radius:16px; padding:16px 16px 16px 15px;
+}
+.rt-step-num{
+  flex:0 0 32px; width:32px; height:32px; border-radius:999px;
+  background:var(--pill-green); color:var(--green);
+  font-family:"Hahmlet", Georgia, serif;
+  font-size:13.5px; font-weight:700;
+  display:flex; align-items:center; justify-content:center;
+  margin-top:1px;
+}
+.rt-step-body{ min-width:0; flex:1 1 auto; }
+.rt-step-body h3{
+  margin:0; font-size:16px; font-weight:800; line-height:1.45;
+  color:#20241F; letter-spacing:-.02em;
+}
+.rt-step-body p{
+  margin:4px 0 0; font-size:14.5px; line-height:1.65; color:var(--body-text); letter-spacing:-.015em;
+}
+.rt-step-body p strong{ font-weight:800; color:var(--green); }
+
+/* ── 피부 타입 카드 (모공팩) ────────────── */
+.rt-type{
+  background:var(--card); border:1px solid var(--line-soft);
+  border-radius:18px; padding:16px 16px 15px;
+}
+.rt-type-head{ display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+.rt-type-name{
+  margin:0; font-size:17px; font-weight:800; color:#1E2A25;
+  letter-spacing:-.02em; line-height:1.4;
+}
+.rt-steps-list{
+  list-style:none; margin:11px 0 0; padding:0;
+  counter-reset:rt-s; display:flex; flex-direction:column; gap:8px;
+}
+.rt-steps-list li{
+  counter-increment:rt-s; position:relative; padding-left:25px;
+  font-size:14px; line-height:1.62; color:var(--green-text); letter-spacing:-.015em;
+}
+.rt-steps-list li::before{
+  content:counter(rt-s); position:absolute; left:0; top:2px;
+  width:18px; height:18px; border-radius:999px;
+  background:var(--pill-green); color:var(--green);
+  font-size:10.5px; font-weight:800; line-height:1;
+  display:flex; align-items:center; justify-content:center;
+}
+.rt-steps-list li strong{ font-weight:800; color:var(--green); }
+
+/* ── 물광팩 비율 박스 ──────────────────── */
+.rt-ratio{
+  padding:16px 15px 15px;
+  background:var(--ratio-bg); border:1px solid var(--ratio-line);
+  border-radius:18px;
+}
+.rt-ratio-title{
+  margin:0; text-align:center; font-size:15.5px; font-weight:800;
+  color:var(--green); letter-spacing:-.02em;
+}
+.rt-ratio-title small{
+  display:block; margin-top:3px; font-size:12px; font-weight:600;
+  color:var(--sub); letter-spacing:-.01em;
+}
+.rt-ratio-card{
+  margin-top:11px; padding:13px 12px 12px; border-radius:14px;
+  background:var(--card-white); border:1px solid var(--line-soft); text-align:center;
+}
+.rt-ratio-card.rt-ratio-hi{ background:#FFFFFF; border:1.5px solid #9FB6A6; }
+.rt-ratio-step{
+  display:inline-block; padding:3px 11px 2px; border-radius:999px;
+  background:var(--panel); color:var(--tan);
+  font-size:11.5px; font-weight:700; letter-spacing:.02em;
+}
+.rt-ratio-hi .rt-ratio-step{ background:var(--pill-green); color:var(--green); }
+.rt-ratio-big{
+  display:block; margin-top:6px;
+  font-family:"Hahmlet", Georgia, serif;
+  font-size:19px; font-weight:800; color:var(--green);
+  letter-spacing:-.01em; line-height:1.35;
+}
+.rt-ratio-note{
+  display:block; margin-top:3px; font-size:12.5px; line-height:1.5;
+  color:var(--sub); letter-spacing:-.01em;
+}
+.rt-ratio-arrow{ text-align:center; font-size:15px; color:var(--tan); line-height:1; padding:6px 0 1px; }
+.rt-ratio-foot{
+  margin:11px 0 0; font-size:12.5px; line-height:1.6;
+  color:var(--green-text); letter-spacing:-.01em; text-align:center;
+}
+
+/* ── Q&A 아코디언 ──────────────────────── */
+.rt-faq{ display:flex; flex-direction:column; gap:9px; }
+.rt-qa{
+  background:var(--card); border:1px solid var(--line-soft);
+  border-radius:14px; overflow:hidden;
+}
+.rt-qa summary{
+  list-style:none; cursor:pointer;
+  padding:14px 16px; min-height:52px;
+  display:flex; align-items:center; justify-content:space-between; gap:10px;
+  font-size:14.5px; font-weight:800; color:#1E2A25; line-height:1.45;
+  -webkit-tap-highlight-color:transparent;
+}
+.rt-qa summary::-webkit-details-marker{ display:none; }
+.rt-qa summary::after{
+  content:"▾"; flex:0 0 auto; font-size:14px; color:var(--tan);
+  transition:transform .18s ease;
+}
+.rt-qa[open] summary::after{ transform:rotate(180deg); }
+.rt-qa-body{
+  padding:12px 16px 14px;
+  font-size:13.5px; line-height:1.68; color:var(--body-text);
+  border-top:1px solid var(--line-soft);
+}
+.rt-qa-body strong{ color:var(--green); font-weight:800; }
+
+/* ── TIP / 주의사항 ────────────────────── */
+.rt-tip{
+  margin-top:12px; padding:13px 15px;
+  background:#FBF2EE; border:1px solid #EBD6CD; border-left:4px solid #C6715B;
+  border-radius:14px; font-size:13.5px; line-height:1.62; color:#4A3A34;
+  letter-spacing:-.01em;
+}
+.rt-tip strong{ color:#8F4330; font-weight:800; }
+.rt-warn{
+  background:var(--warn-bg); border:1px solid var(--warn-line);
+  border-left:5px solid var(--warn-bar); border-radius:16px;
+  padding:16px 16px 15px 18px;
+}
+.rt-cautions{ list-style:none; margin:0; padding:0; counter-reset:rt-c; }
+.rt-cautions li{
+  counter-increment:rt-c; position:relative;
+  padding:0 0 0 24px; font-size:14px; line-height:1.62;
+  color:#3C3A35; letter-spacing:-.015em;
+}
+.rt-cautions li + li{ margin-top:9px; padding-top:9px; border-top:1px solid var(--warn-line); }
+.rt-cautions li::before{
+  content:counter(rt-c); position:absolute; left:0; top:3px;
+  width:17px; height:17px; border-radius:999px;
+  background:#EBD9CE; color:var(--warn-text);
+  font-size:10.5px; font-weight:800; line-height:1;
+  display:flex; align-items:center; justify-content:center;
+}
+.rt-cautions li + li::before{ top:12px; }
+.rt-cautions strong{ font-weight:800; color:var(--warn-text); }
+
+/* ── 하단 내비게이션 ───────────────────── */
+.rt-more{ margin-top:30px; }
+.rt-more-title{
+  margin:0 2px 10px; font-size:14px; font-weight:800;
+  color:var(--green); letter-spacing:-.015em;
+}
+.rt-more-list{ display:flex; flex-direction:column; gap:8px; }
+.rt-more-link{
+  display:flex; align-items:center; justify-content:space-between; gap:10px;
+  width:100%; min-height:54px; margin:0; padding:11px 15px;
+  border-radius:14px; background:var(--card-warm); border:1px solid var(--line);
+  color:var(--ink); font-size:14px; font-weight:800; font-family:inherit;
+  letter-spacing:-.015em; line-height:1.4; text-align:left;
+  text-decoration:none; cursor:pointer; -webkit-tap-highlight-color:transparent;
+  transition:background .15s ease, transform .12s ease;
+}
+@media (hover:hover){ .rt-more-link:hover{ background:#EFEADC; } }
+.rt-more-link:active{ transform:scale(.99); }
+.rt-more-link small{
+  display:block; margin-top:1px; font-size:12px; font-weight:600;
+  color:var(--sub); letter-spacing:-.01em;
+}
+.rt-more-link::after{ content:"→"; flex:0 0 auto; color:var(--tan); font-weight:800; }
+
+/* ── 하단 CTA ──────────────────────────── */
+.rt-cta-wrap{ margin-top:30px; text-align:center; }
+.rt-cta{
+  display:flex; align-items:center; justify-content:center;
+  min-height:56px; padding:14px 20px;
+  border-radius:999px; background:var(--green-cta); color:var(--cream);
+  font-size:16px; font-weight:700; letter-spacing:-.015em; line-height:1.4;
+  text-decoration:none; -webkit-tap-highlight-color:transparent;
+  transition:transform .12s ease, background .15s ease;
+}
+.rt-cta:hover{ background:#16332A; }
+.rt-cta:active{ transform:scale(.985); }
+.rt-cta-note{ margin:12px auto 0; font-size:13px; line-height:1.6; color:var(--sub); }
+.rt-link-btn{
+  display:flex; align-items:center; justify-content:center; gap:6px;
+  min-height:54px; padding:13px 18px; margin-top:12px;
+  border-radius:16px; background:var(--card-warm); border:1.5px solid #D9CDB8;
+  color:var(--tan); font-size:15px; font-weight:800; letter-spacing:-.015em; line-height:1.4;
+  text-decoration:none; cursor:pointer; font-family:inherit; width:100%;
+  -webkit-tap-highlight-color:transparent;
+  transition:transform .12s ease, background .15s ease;
+}
+.rt-link-btn:hover{ background:#EFEADC; }
+.rt-link-btn:active{ transform:scale(.985); }
+
+@media (min-width:520px){
+  body.rt-page{ padding-top:36px; padding-bottom:calc(52px + env(safe-area-inset-bottom)); }
+  .rt-main{ max-width:470px; }
+  .rt-hero{ padding-top:14px; }
+  .rt-brand{ font-size:22px; }
+  .rt-card{ padding:20px 22px; }
+  .rt-step{ padding:18px 20px 18px 18px; }
+  .rt-type{ padding:18px 20px 17px; }
+  .rt-warn{ padding:18px 20px 17px 22px; }
+}
+@media (prefers-reduced-motion:reduce){
+  *{ animation:none !important; transition:none !important; }
+}
+
+</style>
+</head>
+<body class="rt-page">
+<main class="rt-main">
+
+  <div class="rt-backrow"><a class="rt-back" href="routiner.html">← 루티너 사용 가이드로 돌아가기</a></div>
+  <header class="rt-hero">
+    <p class="rt-brand" aria-label="LIMUSE">LIMUSE</p>
+    <p class="rt-hero-pill">HOME CARE GUIDE</p>
+    <h1>물광팩 사용 가이드</h1>
+    <p class="rt-tagline">리뮤즈 1:1 밀착코칭은 카카오톡 채널로 연락주세요</p>
+    <hr class="rt-hero-rule">
+  </header>
+
+  <figure class="rt-product">
+    <div class="rt-duo">
+      <img src="routiner.png" width="386" height="440" alt="루티너 수면 필링팩" decoding="async">
+      <span class="rt-plus" aria-hidden="true">+</span>
+      <img src="cemenzal-light.png" width="316" height="520" alt="세멘잘라이트 고보습 크림" decoding="async">
+    </div>
+    <figcaption class="rt-chips">
+      <span class="rt-chip">루티너</span>
+      <span class="rt-chip">세멘잘라이트</span>
+      <span class="rt-chip">7:1 → 3:1</span>
+    </figcaption>
+  </figure>
+
+  <aside class="rt-intro" aria-label="핵심 안내">
+    <p>물광팩은 각질을 정리하는 <strong>루티너</strong>와 수분 · 진정 고보습 크림 <strong>세멘잘라이트</strong>를 섞어 바르는 수면팩이에요</p>
+    <p>처음에는 <strong>세멘잘라이트 7 : 루티너 1</strong> 비율로 천천히 시작하고, 피부가 적응되면 <strong>세멘잘라이트 3 : 루티너 1</strong>로 변경해요</p>
+  </aside>
+
+  <figure class="rt-fig" style="margin-top:16px;">
+    <img src="routiner-glow-photo.jpg" width="840" height="722" alt="회색 조약돌 위에 놓인 루티너와 세멘잘라이트" loading="lazy" decoding="async">
+  </figure>
+
+  <!-- ═══ 01 믹스 비율 안내 ═══ -->
+  <section class="rt-section" aria-labelledby="rg-s01">
+    <div class="rt-sec-head">
+      <span class="rt-sec-kicker" aria-hidden="true">✦</span>
+      <h2 class="rt-sec-title" id="rg-s01">믹스 비율 안내</h2>
+    </div>
+    <aside class="rt-ratio" aria-label="물광팩 믹스 비율">
+      <p class="rt-ratio-title">물광팩 믹스 비율<small>세멘잘라이트 : 루티너</small></p>
+      <div class="rt-ratio-card">
+        <span class="rt-ratio-step">시작 단계</span>
+        <strong class="rt-ratio-big">세멘잘라이트 7 : 루티너 1</strong>
+        <span class="rt-ratio-note">자극 없이 천천히 피부를 적응시키는 단계예요</span>
+      </div>
+      <div class="rt-ratio-arrow" aria-hidden="true">↓</div>
+      <div class="rt-ratio-card rt-ratio-hi">
+        <span class="rt-ratio-step">적응 후</span>
+        <strong class="rt-ratio-big">세멘잘라이트 3 : 루티너 1</strong>
+        <span class="rt-ratio-note">피부 컨디션을 보며 비율을 조절해요</span>
+      </div>
+      <p class="rt-ratio-foot">처음부터 3:1로 시작하지 말고, 7:1로 시작해 피부가 적응되면 3:1로 변경해요</p>
+    </aside>
+  </section>
+
+  <!-- ═══ 02 이런 분께 추천해요 ═══ -->
+  <section class="rt-section" aria-labelledby="rg-s02">
+    <div class="rt-sec-head">
+      <span class="rt-sec-kicker" aria-hidden="true">✦</span>
+      <h2 class="rt-sec-title" id="rg-s02">이런 분께 추천해요</h2>
+    </div>
+    <ol class="rt-recs">
+      <li class="rt-rec"><span class="rt-rec-num" aria-hidden="true">01</span>
+        <div class="rt-rec-body"><strong>푸석하거나 쾡한 피부</strong><span>각질이 들떠 피부가 칙칙하고 푸석해 보여요</span></div></li>
+      <li class="rt-rec"><span class="rt-rec-num" aria-hidden="true">02</span>
+        <div class="rt-rec-body"><strong>탄력 저하 · 건조</strong><span>건조하고 푸석한 피부에 촉촉한 윤기를 더하고 싶어요</span></div></li>
+      <li class="rt-rec"><span class="rt-rec-num" aria-hidden="true">03</span>
+        <div class="rt-rec-body"><strong>메이크업 들뜸</strong><span>화장이 들뜨고 각질이 눈에 띄어요</span></div></li>
+      <li class="rt-rec"><span class="rt-rec-num" aria-hidden="true">04</span>
+        <div class="rt-rec-body"><strong>좁쌀 · 화이트헤드 반복</strong><span>오돌토돌한 좁쌀과 화이트헤드가 반복돼요</span></div></li>
+      <li class="rt-rec"><span class="rt-rec-num" aria-hidden="true">05</span>
+        <div class="rt-rec-body"><strong>중요한 일정 전 간편 루틴</strong><span>다음 날 중요한 일정을 앞두고 홈케어로 컨디션을 정돈하고 싶어요</span></div></li>
+      <li class="rt-rec"><span class="rt-rec-num" aria-hidden="true">06</span>
+        <div class="rt-rec-body"><strong>매끄러운 피부결</strong><span>거친 피부결과 코 주변 블랙헤드를 함께 정리하고 싶어요</span></div></li>
+    </ol>
+  </section>
+
+  <!-- ═══ 03 물광팩 사용 방법 ═══ -->
+  <section class="rt-section" aria-labelledby="rg-s03">
+    <div class="rt-sec-head">
+      <span class="rt-sec-kicker" aria-hidden="true">✦</span>
+      <h2 class="rt-sec-title" id="rg-s03">물광팩 사용 방법</h2>
+    </div>
+    <div class="rt-stack">
+      <article class="rt-step">
+        <div class="rt-step-num" aria-hidden="true">01</div>
+        <div class="rt-step-body"><h3>세안 &amp; 보습막</h3>
+          <p>세안 후 <strong>토너 · 로션</strong>으로 수분 보호막을 만들어요</p></div>
+      </article>
+      <article class="rt-step">
+        <div class="rt-step-num" aria-hidden="true">02</div>
+        <div class="rt-step-body"><h3>비율대로 믹싱</h3>
+          <p><strong>세멘잘라이트 7 : 루티너 1</strong>로 시작하고, 적응 후에는 <strong>3 : 1</strong>로 섞어요</p></div>
+      </article>
+      <article class="rt-step">
+        <div class="rt-step-num" aria-hidden="true">03</div>
+        <div class="rt-step-body"><h3>얼굴 전체에 얇게 도포</h3>
+          <p><strong>눈가와 입술을 제외</strong>하고 얼굴 전체에 얇게 펴 발라요</p></div>
+      </article>
+      <article class="rt-step">
+        <div class="rt-step-num" aria-hidden="true">04</div>
+        <div class="rt-step-body"><h3>그대로 취침</h3>
+          <p>별도 세안 없이 그대로 잠자리에 들어요</p></div>
+      </article>
+      <article class="rt-step">
+        <div class="rt-step-num" aria-hidden="true">05</div>
+        <div class="rt-step-body"><h3>다음 날 아침 세안</h3>
+          <p><strong>미온수 또는 약산성 세안</strong>으로 부드럽게 씻어내요</p></div>
+      </article>
+      <article class="rt-step">
+        <div class="rt-step-num" aria-hidden="true">06</div>
+        <div class="rt-step-body"><h3>보습 2배 마무리</h3>
+          <p>물광팩을 쓴 날은 <strong>기초 제품을 평소보다 넉넉히</strong>, 특히 크림류로 충분히 보습해요</p></div>
+      </article>
+      <article class="rt-step">
+        <div class="rt-step-num" aria-hidden="true">07</div>
+        <div class="rt-step-body"><h3>낮 자외선 차단</h3>
+          <p>햇빛에 민감해질 수 있으니 <strong>자외선 차단제를 꼭</strong> 발라요</p></div>
+      </article>
+
+      <div class="rt-tip">
+        <strong>TIP · 처음 사용할 때</strong><br>
+        처음 사용하는 분은 소량으로 먼저 테스트하고, 오래 올려두지 말고 얇게 발라요<br>
+        피부 상태를 확인하면서 자극이 느껴지지 않도록 관리해요
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ 04 루티너 vs 세멘잘라이트 비교표 ═══ -->
+  <section class="rt-section" aria-labelledby="rg-s04">
+    <div class="rt-sec-head">
+      <span class="rt-sec-kicker" aria-hidden="true">✦</span>
+      <h2 class="rt-sec-title" id="rg-s04">루티너 vs 세멘잘라이트 한눈에 비교</h2>
+    </div>
+    <div class="rt-table-wrap">
+      <table class="rt-tbl rt-tbl-compare">
+        <thead>
+          <tr><th style="width:22%;">구분</th><th style="width:39%;">루티너</th><th style="width:39%;">세멘잘라이트</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>주요 역할</td><td>각질 정돈 &amp; 저자극 필링</td><td>수분 공급 &amp; 진정</td></tr>
+          <tr><td>핵심 성분</td><td>AHA · BHA · PHA</td><td>5,000PPM(0.5%) 지모뿌리추출물 &amp; 하이드로제네이티드폴리이소부텐</td></tr>
+          <tr><td>주요 효과</td><td>각질 · 색소 · 피지 정리, 피부톤 개선</td><td>수분 충전, 피부 진정, 피부 장벽 강화</td></tr>
+          <tr><td>사용 시간</td><td>저녁 사용 (수면팩)</td><td>낮 &amp; 밤 사용 가능</td></tr>
+          <tr><td>사용 주기</td><td>주 2회</td><td>매일 사용</td></tr>
+          <tr><td>추천 고민</td><td>거친 피부결, 칙칙한 피부톤, 모공 · 피지 고민</td><td>건조함, 민감함, 외부 자극으로부터 보호가 필요한 피부</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="rt-subnote">비워주고 채워주는 균형 케어 — 루티너로 피부를 정돈하고 세멘잘라이트로 깊은 보습과 진정을 더해요</p>
+  </section>
+
+  <!-- ═══ 05 자주 묻는 Q&A ═══ -->
+  <section class="rt-section" aria-labelledby="rg-s05">
+    <div class="rt-sec-head">
+      <span class="rt-sec-kicker" aria-hidden="true">✦</span>
+      <h2 class="rt-sec-title" id="rg-s05">자주 묻는 Q&amp;A</h2>
+    </div>
+    <div class="rt-faq">
+      <details class="rt-qa">
+        <summary>물광팩은 매일 해도 될까요?</summary>
+        <div class="rt-qa-body">아니요<br>루티너에 AHA · BHA · PHA가 들어 있어 매일 사용하기보다 <strong>피부 상태에 맞춰 주기를 조절</strong>하는 게 중요해요<br>일주일에 한 번 정도를 기준으로 하고, 지성 · 여드름 피부는 주 2회, 건성 · 민감 피부는 7~10일에 1회로 조절해요</div>
+      </details>
+      <details class="rt-qa">
+        <summary>바른 뒤 따끔거리면 어떻게 하나요?</summary>
+        <div class="rt-qa-body">약간의 따끔거림은 <strong>1~2분 후 사라질 수 있어요</strong><br>다만 따가움이나 붉어짐이 계속되면 즉시 씻어내고 피부가 회복될 때까지 보습 관리에 집중해요</div>
+      </details>
+      <details class="rt-qa">
+        <summary>다른 각질 제거제와 같이 써도 될까요?</summary>
+        <div class="rt-qa-body"><strong>같은 날 레티놀 · 다른 각질 제거 제품</strong>을 함께 쓰는 건 피해요</div>
+      </details>
+      <details class="rt-qa">
+        <summary>민감한 피부도 사용할 수 있나요?</summary>
+        <div class="rt-qa-body">민감성 피부는 <strong>농도(비율)와 양을 줄여서</strong> 사용해요<br>7:1 비율로 시작하고, 자극이 느껴지면 사용 간격을 늘려요</div>
+      </details>
+      <details class="rt-qa">
+        <summary>사용할 때 꼭 지켜야 할 점이 있나요?</summary>
+        <div class="rt-qa-body"><strong>저녁 사용이 원칙</strong>이에요<br>눈가와 입술은 피하고, 사용 후에는 충분한 보습으로 마무리해요<br>햇빛에 민감해질 수 있으니 낮에는 자외선 차단제를 꼭 발라요</div>
+      </details>
+    </div>
+  </section>
+  
+  <nav class="rt-more" aria-label="다른 꿀조합">
+    <p class="rt-more-title">다른 꿀조합 보기</p>
+    <div class="rt-more-list">
+    <a class="rt-more-link" href="routiner-pore.html"><span><span>모공팩</span><small>루티너 + 비반콴트망카로션</small></span></a>
+    <a class="rt-more-link" href="routiner-melasma.html"><span><span>기미팩</span><small>루티너 + 슈퍼젝션 크림</small></span></a>
+    </div>
+  </nav>
+  <footer class="rt-cta-wrap">
+    <a class="rt-link-btn" href="routiner.html" style="margin-top:0;">← 루티너 사용 가이드로 돌아가기</a>
+    <a class="rt-cta" style="margin-top:12px;" href="https://pf.kakao.com/_xhfUpG/chat" target="_blank" rel="noopener noreferrer">리뮤즈 에스테틱 채널 상담하기</a>
+    <p class="rt-cta-note">카카오채널 1:1 채팅으로 연결돼요</p>
+    <a class="rt-link-btn" href="https://link.pharme.com/view-shop?shopId=PM66368147" target="_blank" rel="noopener noreferrer">리뮤즈 추천제품 모아보기</a>
+  </footer>
+
+</main>
+</body>
+</html>
