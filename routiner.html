@@ -132,11 +132,15 @@ button{ font:inherit; }
 .rt-product > img{
   display:block; width:100%; max-width:236px; height:auto; margin:0 auto;
 }
+.rt-product > img.rt-hero-photo{
+  max-width:100%; border-radius:14px;
+}
 .rt-duo{
   display:flex; align-items:flex-end; justify-content:center; gap:12px;
   padding:4px 0 2px;
 }
 .rt-duo img{ display:block; width:auto; height:196px; max-width:46%; object-fit:contain; }
+.rt-duo img.rt-img-sm{ height:98px; }
 .rt-plus{
   align-self:center; flex:0 0 auto;
   font-family:"Hahmlet", Georgia, serif;
@@ -367,11 +371,16 @@ button{ font:inherit; }
   background:var(--card); border:1px solid var(--line-soft);
   border-radius:18px; padding:16px 16px 15px;
 }
-.rt-type-head{ display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+.rt-type-head{
+  display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap;
+}
 .rt-type-name{
   margin:0; font-size:17px; font-weight:800; color:#1E2A25;
   letter-spacing:-.02em; line-height:1.4;
 }
+.rt-type-name.is-oily{ color:#1F5E48; }
+.rt-type-name.is-normal{ color:#8F5B38; }
+.rt-type-name.is-sensitive{ color:#B35A2C; }
 .rt-steps-list{
   list-style:none; margin:11px 0 0; padding:0;
   counter-reset:rt-s; display:flex; flex-direction:column; gap:8px;
@@ -563,7 +572,7 @@ button{ font:inherit; }
   </header>
 
   <figure class="rt-product">
-    <img src="routiner.png" width="386" height="440" alt="아엑센다 루티너 수면 필링팩 15ml" decoding="async">
+    <img src="routiner-hero-photo.jpg" width="840" height="547" alt="아엑센다 루티너 본품과 대용량" class="rt-hero-photo" decoding="async">
     <figcaption class="rt-chips">
       <span class="rt-chip">AHA · BHA · PHA</span>
       <span class="rt-chip">나이아신아마이드</span>

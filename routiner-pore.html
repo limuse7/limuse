@@ -132,11 +132,15 @@ button{ font:inherit; }
 .rt-product > img{
   display:block; width:100%; max-width:236px; height:auto; margin:0 auto;
 }
+.rt-product > img.rt-hero-photo{
+  max-width:100%; border-radius:14px;
+}
 .rt-duo{
   display:flex; align-items:flex-end; justify-content:center; gap:12px;
   padding:4px 0 2px;
 }
 .rt-duo img{ display:block; width:auto; height:196px; max-width:46%; object-fit:contain; }
+.rt-duo img.rt-img-sm{ height:98px; }
 .rt-plus{
   align-self:center; flex:0 0 auto;
   font-family:"Hahmlet", Georgia, serif;
@@ -367,11 +371,16 @@ button{ font:inherit; }
   background:var(--card); border:1px solid var(--line-soft);
   border-radius:18px; padding:16px 16px 15px;
 }
-.rt-type-head{ display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+.rt-type-head{
+  display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap;
+}
 .rt-type-name{
   margin:0; font-size:17px; font-weight:800; color:#1E2A25;
   letter-spacing:-.02em; line-height:1.4;
 }
+.rt-type-name.is-oily{ color:#1F5E48; }
+.rt-type-name.is-normal{ color:#8F5B38; }
+.rt-type-name.is-sensitive{ color:#B35A2C; }
 .rt-steps-list{
   list-style:none; margin:11px 0 0; padding:0;
   counter-reset:rt-s; display:flex; flex-direction:column; gap:8px;
@@ -565,7 +574,7 @@ button{ font:inherit; }
 
   <figure class="rt-product">
     <div class="rt-duo">
-      <img src="routiner.png" width="386" height="440" alt="루티너 수면 필링팩" decoding="async">
+      <img src="routiner.png" width="386" height="440" alt="루티너 수면 필링팩" class="rt-img-sm" decoding="async">
       <span class="rt-plus" aria-hidden="true">+</span>
       <img src="mangca-lotion.png" width="154" height="440" alt="비반콴트망카 로션" decoding="async">
     </div>
@@ -612,8 +621,8 @@ button{ font:inherit; }
     <div class="rt-stack">
       <article class="rt-type">
         <div class="rt-type-head">
+          <h3 class="rt-type-name is-oily">지성 피부</h3>
           <span class="rt-pill">루티너 1알 · 아침 망카로션</span>
-          <h3 class="rt-type-name">지성 피부</h3>
         </div>
         <ol class="rt-steps-list">
           <li>저녁 세안 후 토너로 <strong>수분 보호막</strong>을 만들어요</li>
@@ -625,8 +634,8 @@ button{ font:inherit; }
 
       <article class="rt-type">
         <div class="rt-type-head">
+          <h3 class="rt-type-name is-normal">일반 · 중성 피부</h3>
           <span class="rt-pill">루티너 1알 + 망카로션 2~3알</span>
-          <h3 class="rt-type-name">일반 · 중성 피부</h3>
         </div>
         <ol class="rt-steps-list">
           <li>저녁 세안 후 토너로 <strong>수분 보호막</strong>을 만들어요</li>
@@ -637,8 +646,8 @@ button{ font:inherit; }
 
       <article class="rt-type">
         <div class="rt-type-head">
+          <h3 class="rt-type-name is-sensitive">민감 · 예민 피부</h3>
           <span class="rt-pill">망카로션 먼저 + 루티너 1/3알</span>
-          <h3 class="rt-type-name">민감 · 예민 피부</h3>
         </div>
         <ol class="rt-steps-list">
           <li>저녁 세안 후 토너로 <strong>수분 보호막</strong>을 만들어요</li>

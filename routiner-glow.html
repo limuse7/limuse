@@ -132,11 +132,15 @@ button{ font:inherit; }
 .rt-product > img{
   display:block; width:100%; max-width:236px; height:auto; margin:0 auto;
 }
+.rt-product > img.rt-hero-photo{
+  max-width:100%; border-radius:14px;
+}
 .rt-duo{
   display:flex; align-items:flex-end; justify-content:center; gap:12px;
   padding:4px 0 2px;
 }
 .rt-duo img{ display:block; width:auto; height:196px; max-width:46%; object-fit:contain; }
+.rt-duo img.rt-img-sm{ height:98px; }
 .rt-plus{
   align-self:center; flex:0 0 auto;
   font-family:"Hahmlet", Georgia, serif;
@@ -367,11 +371,16 @@ button{ font:inherit; }
   background:var(--card); border:1px solid var(--line-soft);
   border-radius:18px; padding:16px 16px 15px;
 }
-.rt-type-head{ display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+.rt-type-head{
+  display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap;
+}
 .rt-type-name{
   margin:0; font-size:17px; font-weight:800; color:#1E2A25;
   letter-spacing:-.02em; line-height:1.4;
 }
+.rt-type-name.is-oily{ color:#1F5E48; }
+.rt-type-name.is-normal{ color:#8F5B38; }
+.rt-type-name.is-sensitive{ color:#B35A2C; }
 .rt-steps-list{
   list-style:none; margin:11px 0 0; padding:0;
   counter-reset:rt-s; display:flex; flex-direction:column; gap:8px;
@@ -565,7 +574,7 @@ button{ font:inherit; }
 
   <figure class="rt-product">
     <div class="rt-duo">
-      <img src="routiner.png" width="386" height="440" alt="루티너 수면 필링팩" decoding="async">
+      <img src="routiner.png" width="386" height="440" alt="루티너 수면 필링팩" class="rt-img-sm" decoding="async">
       <span class="rt-plus" aria-hidden="true">+</span>
       <img src="cemenzal-light.png" width="316" height="520" alt="세멘잘라이트 고보습 크림" decoding="async">
     </div>
@@ -582,7 +591,7 @@ button{ font:inherit; }
   </aside>
 
   <figure class="rt-fig" style="margin-top:16px;">
-    <img src="routiner-glow-photo.jpg" width="840" height="722" alt="회색 조약돌 위에 놓인 루티너와 세멘잘라이트" loading="lazy" decoding="async">
+    <img src="routiner-glow-photo.jpg" width="840" height="745" alt="회색 조약돌 위에 놓인 루티너와 세멘잘라이트" loading="lazy" decoding="async">
   </figure>
 
   <!-- ═══ 01 믹스 비율 안내 ═══ -->
@@ -665,7 +674,7 @@ button{ font:inherit; }
       <article class="rt-step">
         <div class="rt-step-num" aria-hidden="true">06</div>
         <div class="rt-step-body"><h3>보습 2배 마무리</h3>
-          <p>물광팩을 쓴 날은 <strong>기초 제품을 평소보다 넉넉히</strong>, 특히 크림류로 충분히 보습해요</p></div>
+          <p>물광팩을 쓴 날은 <strong>기초 제품을 평소보다 넉넉히</strong>,<br>특히 크림류로 충분히 보습해요</p></div>
       </article>
       <article class="rt-step">
         <div class="rt-step-num" aria-hidden="true">07</div>
@@ -685,7 +694,7 @@ button{ font:inherit; }
   <section class="rt-section" aria-labelledby="rg-s04">
     <div class="rt-sec-head">
       <span class="rt-sec-kicker" aria-hidden="true">✦</span>
-      <h2 class="rt-sec-title" id="rg-s04">루티너 vs 세멘잘라이트 한눈에 비교</h2>
+      <h2 class="rt-sec-title" id="rg-s04">루티너와 세멘잘라이트의 역할</h2>
     </div>
     <div class="rt-table-wrap">
       <table class="rt-tbl rt-tbl-compare">
