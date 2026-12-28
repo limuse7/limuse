@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#F8F4EC">
+<title>리뮤즈 슈젝홈 사용가이드</title>
+<link rel="canonical" href="https://limuse7.github.io/limuse/superjection.html">
+<meta name="description" content="리뮤즈 1:1 상담 기준 · 안전하고 정확한 미세 통로 케어">
+<!-- Open Graph / Kakao share preview -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="리뮤즈 에스테틱 (LIMUSE)">
+<meta property="og:title" content="리뮤즈 슈젝홈 사용가이드">
+<meta property="og:description" content="리뮤즈 1:1 상담 기준 · 안전하고 정확한 미세 통로 케어">
+<meta property="og:url" content="https://limuse7.github.io/limuse/superjection.html">
+<meta property="og:image" content="https://limuse7.github.io/limuse/og-superjection.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="리뮤즈 슈젝홈 사용가이드">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="리뮤즈 슈젝홈 사용가이드">
+<meta name="twitter:description" content="리뮤즈 1:1 상담 기준 · 안전하고 정확한 미세 통로 케어">
+<meta name="twitter:image" content="https://limuse7.github.io/limuse/og-superjection.jpg">
+<!-- 웹폰트: Bodoni Moda (LIMUSE) · Hahmlet (제목) · Pretendard (본문) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,600&family=Hahmlet:wght@600;800&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css">
+<!--
+  리뮤즈 에스테틱(LIMUSE) · 슈젝홈 사용가이드  ·  GitHub Pages: superjection.html
+  - mini-apps/limuse-superjection/index.html 과 같은 본문 (빌더: scripts/build-superjection.py)
+  - 이미지: 같은 폴더의 superjection-levels.png, 공유 미리보기: og-superjection.jpg (1200×630)
+  - 하단 '파데프리 사용 가이드 보기 →' 는 같은 사이트의 index.html 로 연결
+-->
+<style>
+:root{
+  color-scheme: light;
+  --bg:#F8F4EC;
+  --bg-top:#F7F6F1;
+  --card-warm:#F4F0E7;
+  --card:#FCFBF6;
+  --card-white:#FCFCF8;
+  --tile:#ECECE0;
+  --panel:#F0ECE0;
+  --pill-green:#E4E8E4;
+  --green:#1F3A31;
+  --green-cta:#1C3C31;
+  --green-text:#33453D;
+  --ink:#232623;
+  --sub:#605F58;
+  --muted:#5C6A63;
+  --tan:#7E6642;
+  --tan-deco:#98805A;
+  --line:#E4DFD3;
+  --line-soft:#E8E3D8;
+  --line-head:#DAD4C8;
+  --cream:#F8F4EC;
+  --warn-bg:#F7EBE5;
+  --warn-line:#EBD5CA;
+  --warn-bar:#96503C;
+  --warn-text:#8B4634;
+  --link-bg:#F4F0E5;
+  --link-line:#D9CDB8;
+}
+*,*::before,*::after{ box-sizing:border-box; }
+html{ -webkit-text-size-adjust:100%; background:var(--bg); }
+body.sj-page{
+  margin:0; min-height:100vh;
+  background:linear-gradient(180deg, var(--bg-top) 0, var(--bg) 180px);
+  background-color:var(--bg);
+  color:var(--ink);
+  font-family:"Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  font-size:15px; line-height:1.68; letter-spacing:-.01em;
+  -webkit-font-smoothing:antialiased;
+  padding:16px 16px calc(36px + env(safe-area-inset-bottom));
+  word-break:keep-all;
+  overflow-wrap:anywhere;
+}
+a{ color:inherit; }
+button{ font:inherit; }
+.sj-main{ max-width:460px; margin:0 auto; }
+
+/* ── 상단 헤더 ─────────────────────────── */
+.sj-hero{ text-align:center; padding:10px 4px 0; }
+.sj-brand{
+  margin:0;
+  font-family:"Bodoni Moda", "Hahmlet", Georgia, serif;
+  font-size:20px; font-weight:600; letter-spacing:.38em; padding-left:.38em;
+  color:var(--green); line-height:1.25;
+}
+.sj-hero-pill{
+  display:inline-block;
+  margin:14px 0 0;
+  padding:5px 16px 4px;
+  border-radius:999px;
+  background:var(--panel);
+  color:var(--tan);
+  font-size:12.5px; font-weight:600; line-height:1.5;
+  letter-spacing:.06em;
+}
+.sj-hero h1{
+  margin:14px 0 0;
+  font-size:clamp(26px, 7.4vw, 30px);
+  font-weight:800; letter-spacing:-.025em; line-height:1.3;
+  color:#1E2A25;
+}
+.sj-hero .sj-tagline{
+  margin:10px 0 0;
+  font-size:14.5px; line-height:1.5; color:var(--sub);
+  letter-spacing:-.01em;
+}
+.sj-hero-rule{
+  height:1px; border:0; margin:22px 2px 0;
+  background:var(--line-head);
+}
+
+/* ── 카드 공통 ─────────────────────────── */
+.sj-card{
+  background:var(--card);
+  border:1px solid var(--line-soft);
+  border-radius:18px;
+}
+.sj-pad{ padding:18px; }
+.sj-stack{ display:flex; flex-direction:column; gap:12px; }
+
+/* ── 핵심 원리 (흰 카드 + 탄 브라운 왼쪽 바) ── */
+.sj-principle{
+  margin-top:22px;
+  padding:17px 18px 17px 20px;
+  background:var(--card-white);
+  border:1px solid var(--line-soft);
+  border-left:5px solid var(--tan-deco);
+  border-radius:16px;
+}
+.sj-principle p{
+  margin:0;
+  font-size:15px; line-height:1.7; color:var(--ink);
+  letter-spacing:-.015em;
+}
+.sj-principle strong{ font-weight:800; color:var(--ink); }
+
+/* ── 위생 필수 체크 / 주의 카드 (연분홍 + 적갈 왼쪽 바) ── */
+.sj-alert{
+  margin-top:12px;
+  padding:17px 18px 17px 20px;
+  background:var(--warn-bg);
+  border:1px solid var(--warn-line);
+  border-left:5px solid var(--warn-bar);
+  border-radius:16px;
+}
+.sj-alert p{
+  margin:0;
+  font-size:15px; line-height:1.7; color:var(--ink);
+  letter-spacing:-.015em;
+}
+.sj-alert strong{ font-weight:800; color:var(--warn-text); }
+
+/* ── 섹션 공통 ─────────────────────────── */
+.sj-section{ margin-top:30px; }
+.sj-sec-head{
+  display:flex; align-items:baseline; gap:10px;
+  margin:0 2px 13px; padding-bottom:10px;
+  border-bottom:1px solid var(--line-head);
+}
+.sj-sec-num{
+  font-family:"Hahmlet", Georgia, serif;
+  font-size:18px; font-weight:600; letter-spacing:.03em;
+  color:var(--tan); line-height:1.2;
+}
+.sj-sec-title{
+  margin:0;
+  font-size:21px; font-weight:800; letter-spacing:-.025em; line-height:1.35;
+  color:#1E2A25;
+}
+
+/* ── 라벨 · 값 표 (01 압 조절 / 05 회복 타임라인) ── */
+.sj-table{
+  background:var(--card-white);
+  border:1px solid var(--line-soft);
+  border-radius:18px;
+  overflow:hidden;
+}
+.sj-tr{ display:grid; grid-template-columns:41.5% minmax(0,1fr); align-items:stretch; }
+.sj-tr + .sj-tr{ border-top:1px solid var(--line); }
+.sj-label{
+  display:flex; align-items:center;
+  padding:14px 10px 14px 16px;
+  background:var(--panel);
+  border-right:1px solid var(--line);
+  color:var(--green-text);
+  font-size:14px; font-weight:800; line-height:1.45; letter-spacing:-.02em;
+}
+.sj-td{
+  display:block;
+  padding:14px 14px 14px 14px;
+  color:var(--ink);
+  font-size:14.5px; line-height:1.6; letter-spacing:-.015em;
+  min-width:0;
+  align-self:stretch;
+}
+.sj-td strong{ font-weight:800; color:var(--ink); }
+
+/* ── LEVEL 그래픽 표 (크롭 이미지) ──────── */
+.sj-levels{ margin:0; }
+.sj-levels-img{
+  display:block; width:100%; height:auto;
+  border-radius:19px;
+}
+
+/* ── 부위 카드 ─────────────────────────── */
+.sj-zone h3{
+  margin:0;
+  font-size:16.5px; font-weight:800; line-height:1.45; color:#20241F;
+  letter-spacing:-.02em;
+}
+.sj-zone p{
+  margin:4px 0 0;
+  font-size:15.5px; font-weight:500; line-height:1.55; color:var(--green-text);
+  letter-spacing:-.015em;
+}
+
+/* 목록 */
+.sj-card-list{ margin:0; padding-left:18px; }
+.sj-card-list li{
+  font-size:15px; line-height:1.68; color:var(--green-text);
+  letter-spacing:-.015em;
+  padding-left:2px;
+}
+.sj-card-list li + li{ margin-top:12px; }
+.sj-card-list li::marker{ color:#3D4B44; font-size:.95em; }
+.sj-card-list strong{ font-weight:800; color:var(--green); }
+.sj-card-list .sj-sep{ color:#8E8A80; padding:0 1px; }
+
+/* 카드 안 제목 */
+.sj-card-title{
+  margin:0 0 8px;
+  font-size:16.5px; font-weight:800; letter-spacing:-.02em; line-height:1.45;
+  color:#20241F;
+}
+
+/* ── 02 진행 순서 (숫자 카드) ───────────── */
+.sj-step{
+  display:flex; align-items:flex-start; gap:12px;
+  padding:18px 18px 18px 16px;
+}
+.sj-step-num{
+  flex:0 0 44px; width:44px;
+  font-family:"Hahmlet", Georgia, serif;
+  font-size:23px; font-weight:600; letter-spacing:.02em; line-height:1.25;
+  color:var(--tan);
+  padding-top:1px;
+}
+.sj-step-body{ min-width:0; flex:1 1 auto; }
+.sj-step-body h3{
+  margin:0;
+  font-size:16.5px; font-weight:800; line-height:1.45; color:#20241F;
+  letter-spacing:-.02em;
+}
+.sj-step-body p{
+  margin:4px 0 0;
+  font-size:15px; line-height:1.68; color:var(--muted);
+  letter-spacing:-.015em;
+}
+.sj-step-body p strong{ font-weight:800; color:var(--green-text); }
+
+/* ── 영상 버튼 (▶ YouTube) ──────────────── */
+.sj-video-btn{
+  display:flex; align-items:center; justify-content:center; gap:8px;
+  min-height:56px; padding:14px 18px;
+  border-radius:16px;
+  background:var(--link-bg);
+  border:1.5px solid var(--link-line);
+  color:var(--tan);
+  font-size:15.5px; font-weight:800; letter-spacing:-.015em; line-height:1.4;
+  text-align:center; text-decoration:none;
+  -webkit-tap-highlight-color:transparent;
+  transition:transform .12s ease, background .15s ease;
+}
+.sj-video-btn:hover{ background:#EFEADC; }
+.sj-video-btn:active{ transform:scale(.985); }
+.sj-video-btn:focus-visible{ outline:2px solid var(--green); outline-offset:2px; }
+.sj-video-btn .sj-play{ font-size:13px; line-height:1; }
+
+/* ── 03 본문 카드 ───────────────────────── */
+.sj-body-text{
+  margin:0;
+  font-size:15px; line-height:1.68; color:var(--ink);
+  letter-spacing:-.015em;
+}
+.sj-body-text strong{ font-weight:800; color:var(--green); }
+
+/* ── 04 연분홍 주의 카드 ────────────────── */
+.sj-alert-card{
+  background:var(--warn-bg);
+  border:1px solid var(--warn-line);
+  border-left:5px solid var(--warn-bar);
+  border-radius:16px;
+  padding:17px 18px 17px 20px;
+}
+.sj-alert-card .sj-alert-title{
+  margin:0 0 8px;
+  font-size:16.5px; font-weight:800; letter-spacing:-.02em; line-height:1.45;
+  color:var(--warn-text);
+}
+.sj-alert-card .sj-card-list li{ color:var(--ink); }
+.sj-alert-card .sj-card-list li::marker{ color:#3D302C; }
+.sj-alert-card .sj-alert-key{ font-weight:800; color:var(--warn-text); }
+.sj-alert-card .sj-em{ font-style:normal; font-weight:800; color:var(--warn-text); }
+
+/* ── FAQ ────────────────────────────────── */
+.sj-faq-list{ display:grid; gap:11px; }
+.sj-faq{
+  background:var(--card-white);
+  border:1px solid var(--line-soft);
+  border-radius:16px;
+  transition:border-color .18s ease;
+}
+.sj-faq[open]{ border-color:#D3CBBB; }
+.sj-faq summary{
+  list-style:none;
+  display:flex; align-items:center; justify-content:space-between; gap:12px;
+  min-height:56px; padding:15px 16px 15px 18px;
+  cursor:pointer;
+  font-size:16px; font-weight:800; line-height:1.45; color:#20241F;
+  letter-spacing:-.02em;
+  -webkit-tap-highlight-color:transparent;
+  border-radius:16px;
+  transition:background .15s ease;
+}
+@media (hover:hover){ .sj-faq summary:hover{ background:#F8F5EC; } }
+.sj-faq summary:active{ background:var(--panel); }
+.sj-faq[open] summary{ background:transparent; }
+.sj-faq summary::-webkit-details-marker{ display:none; }
+.sj-faq summary:focus-visible{ outline:2px solid var(--green); outline-offset:2px; }
+.sj-ficon{
+  position:relative; flex:0 0 22px; width:22px; height:22px;
+  color:var(--tan-deco);
+}
+.sj-ficon::before, .sj-ficon::after{
+  content:""; position:absolute; left:50%; top:50%;
+  width:13px; height:1.6px; border-radius:2px; background:currentColor;
+  transform:translate(-50%,-50%);
+  transition:transform .22s ease, opacity .22s ease;
+}
+.sj-ficon::after{ transform:translate(-50%,-50%) rotate(90deg); }
+.sj-faq[open] .sj-ficon::after{ transform:translate(-50%,-50%) rotate(0deg); opacity:0; }
+.sj-faq-a{
+  padding:0 18px 18px;
+  margin-top:-5px;
+  font-size:15px; line-height:1.72; color:#55625B; letter-spacing:-.015em;
+  animation:sjFadeDown .22s ease both;
+}
+@keyframes sjFadeDown{ from{ opacity:0; transform:translateY(-4px); } to{ opacity:1; transform:none; } }
+
+/* ── 하단 버튼 & 링크 ───────────────────── */
+.sj-cta-wrap{ margin-top:30px; text-align:center; }
+.sj-link-btn{
+  display:flex; align-items:center; justify-content:center; gap:8px;
+  min-height:56px; padding:14px 18px; margin-bottom:14px;
+  border-radius:16px;
+  background:var(--link-bg);
+  border:1.5px solid var(--link-line);
+  color:var(--tan);
+  font-size:15.5px; font-weight:800; letter-spacing:-.015em; line-height:1.4;
+  text-align:center; text-decoration:none;
+  -webkit-tap-highlight-color:transparent;
+  transition:transform .12s ease, background .15s ease;
+}
+.sj-link-btn:hover{ background:#EFEADC; }
+.sj-link-btn:active{ transform:scale(.985); }
+.sj-link-btn:focus-visible{ outline:2px solid var(--green); outline-offset:2px; }
+.sj-link-btn .sj-book{ font-size:16px; line-height:1; }
+.sj-cta{
+  display:flex; align-items:center; justify-content:center;
+  min-height:56px; padding:14px 20px;
+  border-radius:999px;
+  background:var(--green-cta); color:var(--cream);
+  font-size:16px; font-weight:700; letter-spacing:-.015em; line-height:1.4;
+  text-decoration:none;
+  -webkit-tap-highlight-color:transparent;
+  transition:transform .12s ease, background .15s ease;
+}
+.sj-cta:hover{ background:#16332A; }
+.sj-cta:active{ transform:scale(.985); }
+.sj-cta:focus-visible{ outline:2px solid var(--green-cta); outline-offset:3px; }
+.sj-cta-note{
+  margin:12px auto 0;
+  font-size:13px; line-height:1.6; color:var(--sub); letter-spacing:-.015em;
+}
+.sj-guide-link-wrap{ margin:14px 0 0; }
+.sj-guide-link{
+  display:inline-flex; align-items:center; justify-content:center;
+  min-height:44px; padding:8px 14px;
+  margin:0; border:0; background:none;
+  color:var(--tan);
+  font-size:15px; font-weight:800; letter-spacing:-.01em; line-height:1.5;
+  text-decoration:none; cursor:pointer;
+  -webkit-tap-highlight-color:transparent;
+}
+.sj-guide-link:active{ opacity:.65; }
+.sj-guide-link:focus-visible{ outline:2px solid var(--green); outline-offset:2px; border-radius:8px; }
+
+/* ── 넓은 화면(PC 브라우저) ─────────────── */
+@media (min-width:520px){
+  body.sj-page{ padding-top:36px; padding-bottom:calc(52px + env(safe-area-inset-bottom)); }
+  .sj-main{ max-width:470px; }
+  .sj-hero{ padding-top:14px; }
+  .sj-brand{ font-size:22px; }
+  .sj-pad{ padding:20px 22px; }
+  .sj-step{ padding:20px 22px 20px 20px; }
+  .sj-alert-card{ padding:19px 22px 19px 24px; }
+  .sj-faq summary{ padding:16px 20px 16px 22px; }
+  .sj-faq-a{ padding:0 22px 20px; }
+}
+@media (prefers-reduced-motion:reduce){
+  *{ animation:none !important; transition:none !important; }
+}
+
+</style>
+</head>
+<body class="sj-page">
+<main class="sj-main">
+
+    <!-- ═══ 상단 브랜드 헤더 ═══ -->
+    <header class="sj-hero">
+      <p class="sj-brand" aria-label="LIMUSE">LIMUSE</p>
+      <p class="sj-hero-pill">SUPERJECTION HOME GUIDE</p>
+      <h1>리뮤즈 슈젝홈 사용가이드</h1>
+      <p class="sj-tagline">리뮤즈 1:1 상담 기준 · 안전하고 정확한 미세 통로 케어</p>
+      <hr class="sj-hero-rule">
+    </header>
+
+    <!-- ═══ 핵심 원리 & 위생 필수 체크 ═══ -->
+    <aside class="sj-principle" aria-label="핵심 원리">
+      <p><strong>핵심 원리</strong> · 피부의 미세 통로를 열어 슈젝홈 앰플을 깊고 고르게 전달하는 홈케어예요. 현재 <strong>전문가용 롤러</strong>로 출고되니 첫 회차는 꼭 손에 힘을 빼고 개별 가이드를 따라 진행해 주세요.</p>
+    </aside>
+
+    <aside class="sj-alert" aria-label="위생 필수 체크">
+      <p><strong>위생 필수 체크</strong> · 세게 오래 하는 것보다 위생과 저자극이 먼저예요. <strong>니트릴 장갑 착용과 일회용 롤러 사용</strong>을 권장하며, 매 회차 후면 카메라로 피부 기록을 남겨 두세요.</p>
+    </aside>
+
+    <!-- ═══ 01 압 조절 & 피부별 기준 ═══ -->
+    <section class="sj-section" aria-labelledby="sj-s01">
+      <div class="sj-sec-head">
+        <span class="sj-sec-num" aria-hidden="true">01</span>
+        <h2 class="sj-sec-title" id="sj-s01">압 조절 &amp; 피부별 기준</h2>
+      </div>
+
+      <div class="sj-stack">
+
+        <div class="sj-table" role="table" aria-label="피부별 압 조절 기준">
+          <div class="sj-tr" role="row">
+            <div class="sj-label" role="rowheader">예민 피부 (첫 회)</div>
+            <div class="sj-td" role="cell">한 부위당 <strong>3회</strong> 반복 · 길게 잡고 약하게</div>
+          </div>
+          <div class="sj-tr" role="row">
+            <div class="sj-label" role="rowheader">일반 피부 (첫 회)</div>
+            <div class="sj-td" role="cell">한 부위당 <strong>4회</strong> 반복 · 가벼운 압으로</div>
+          </div>
+          <div class="sj-tr" role="row">
+            <div class="sj-label" role="rowheader">노화·모공·두꺼운 피부</div>
+            <div class="sj-td" role="cell">한 부위당 <strong>5회</strong> 반복 · 짧게 잡고 조절</div>
+          </div>
+          <div class="sj-tr" role="row">
+            <div class="sj-label" role="rowheader">전체 소요 시간</div>
+            <div class="sj-td" role="cell"><strong>10분 이내</strong> 마무리</div>
+          </div>
+          <div class="sj-tr" role="row">
+            <div class="sj-label" role="rowheader">기본 권장 주기</div>
+            <div class="sj-td" role="cell"><strong>7일 간격</strong> (회복 느린 피부는 <strong>10일</strong>)</div>
+          </div>
+        </div>
+
+        <!-- IMG_3287의 슈퍼젝션 홈키트 LEVEL 1~3 그래픽 표를 카드 영역만 크롭한 이미지 -->
+        <figure class="sj-levels">
+          <img class="sj-levels-img" src="superjection-levels.png" width="866" height="1079" alt="슈퍼젝션 홈키트 강도 조절 안내 — LEVEL 1 민감 피부·처음 사용하는 피부: 사용시간 6~7분, 한자리 롤링 횟수 3회 / LEVEL 2 일반 피부·적응된 피부: 7~8분, 4회 / LEVEL 3 두꺼운 피부·탄력·모공 고민 피부: 8~10분, 5회" loading="lazy" decoding="async">
+        </figure>
+
+        <article class="sj-card sj-pad sj-zone">
+          <h3>압을 조금 더 줘도 되는 부위</h3>
+          <p>이마 · 코 · 턱라인</p>
+        </article>
+
+        <article class="sj-card sj-pad sj-zone">
+          <h3>압을 최소화해야 하는 부위</h3>
+          <p>눈가 · 콧등 · 광대 · 관자</p>
+        </article>
+
+        <article class="sj-card sj-pad">
+          <ul class="sj-card-list">
+            <li><strong>길게 밀지 마세요</strong> · 스크래치 예방을 위해 짧게 끊어 굴려 주세요.</li>
+            <li><strong>“하나-둘-셋” 박자</strong> · 얼굴을 구획별로 나눠 빈 곳 없이 일정하게 지나가요.</li>
+            <li><strong>점진적 적응</strong> · 1회차 3번 → 2회차 4번 → 3회차 5번 순서로 천천히 올려 주세요.</li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ═══ 02 케어 진행 순서 ═══ -->
+    <section class="sj-section" aria-labelledby="sj-s02">
+      <div class="sj-sec-head">
+        <span class="sj-sec-num" aria-hidden="true">02</span>
+        <h2 class="sj-sec-title" id="sj-s02">케어 진행 순서</h2>
+      </div>
+
+      <div class="sj-stack">
+
+        <article class="sj-card sj-step">
+          <div class="sj-step-num" aria-hidden="true">00</div>
+          <div class="sj-step-body">
+            <h3>전처리 (권장)</h3>
+            <p>세멘시트(10~20분, 개봉 전 충분히 주물러 사용) 또는 루티너·딥클렌징으로 가볍게 모공을 비워 주세요.</p>
+          </div>
+        </article>
+
+        <article class="sj-card sj-step">
+          <div class="sj-step-num" aria-hidden="true">01</div>
+          <div class="sj-step-body">
+            <h3>스타터 앰플 도포</h3>
+            <p>세안 후 마른 얼굴에 스타터 앰플을 고르게 펴 발라 주세요.</p>
+          </div>
+        </article>
+
+        <article class="sj-card sj-step">
+          <div class="sj-step-num" aria-hidden="true">02</div>
+          <div class="sj-step-body">
+            <h3>니들 결합 · 액티베이터 롤링</h3>
+            <p>니들을 결합하고 액티베이터 앰플에 고깔을 끼워 짧게 끊어 롤링해 주세요. (10분 이내)</p>
+          </div>
+        </article>
+
+        <article class="sj-card sj-step">
+          <div class="sj-step-num" aria-hidden="true">03</div>
+          <div class="sj-step-body">
+            <h3>액티브 크림 마무리</h3>
+            <p>앰플 흡수 후 키트의 액티브 크림을 <strong>완두콩 5알 이상</strong> 넉넉히 발라 주세요.</p>
+          </div>
+        </article>
+
+        <article class="sj-card sj-step">
+          <div class="sj-step-num" aria-hidden="true">04</div>
+          <div class="sj-step-body">
+            <h3>카멘시트 진정 (추천)</h3>
+            <p>즉시 <strong>15분 이내</strong>로 쿨링 진정해 열감을 잡아 주세요.</p>
+          </div>
+        </article>
+
+        <a class="sj-video-btn" href="https://www.youtube.com/watch?v=Vw8nj3nThwQ" target="_blank" rel="noopener noreferrer"><span class="sj-play" aria-hidden="true">▶</span><span>슈젝홈 풀 사용 가이드 영상 보기 (YouTube)</span></a>
+
+      </div>
+    </section>
+
+    <!-- ═══ 03 케어 후 일주일 재생 관리 ═══ -->
+    <section class="sj-section" aria-labelledby="sj-s03">
+      <div class="sj-sec-head">
+        <span class="sj-sec-num" aria-hidden="true">03</span>
+        <h2 class="sj-sec-title" id="sj-s03">케어 후 일주일 재생 관리</h2>
+      </div>
+
+      <article class="sj-card sj-pad">
+        <h3 class="sj-card-title">늙기싫다 조합 (세멘잘라이트 + 비반콴트망카 로션)</h3>
+        <p class="sj-body-text">케어 후 일주일간은 평소 사용량보다 <strong>2배 넉넉하게</strong> 발라 주세요 (특히 저녁). 보습·장벽 회복에 집중할수록 피부 결과 탄력이 더 안정적으로 올라와요.</p>
+      </article>
+    </section>
+
+    <!-- ═══ 04 꼭 지켜야 할 주의사항 ═══ -->
+    <section class="sj-section" aria-labelledby="sj-s04">
+      <div class="sj-sec-head">
+        <span class="sj-sec-num" aria-hidden="true">04</span>
+        <h2 class="sj-sec-title" id="sj-s04">꼭 지켜야 할 주의사항</h2>
+      </div>
+
+      <div class="sj-stack">
+
+        <article class="sj-card sj-pad">
+          <h3 class="sj-card-title">시술 전 · 하지 말아야 할 피부 &amp; 부위</h3>
+          <ul class="sj-card-list">
+            <li><strong>피해야 할 피부 상태</strong> · 상처, 화농성 여드름, 감염·헤르페스 의심 부위, 심한 홍조·알레르기 반응이 있는 곳은 진행하지 마세요.</li>
+            <li><strong>최근 시술 간격 확인</strong> · 레이저·필링 등 다른 피부 시술을 받으셨다면 시작 전 꼭 간격을 먼저 문의해 주세요.</li>
+            <li><strong>금지 부위</strong> · 눈꺼풀, 안구 주변, 입술 점막 위는 피해 주세요.</li>
+          </ul>
+        </article>
+
+        <article class="sj-card sj-pad">
+          <h3 class="sj-card-title">위생 · 강도 · 시간 원칙</h3>
+          <ul class="sj-card-list">
+            <li><strong>일회용 · 본인 전용</strong> · 롤러는 재사용하거나 가족과 공유하지 말고, 니트릴 장갑을 착용해 위생적으로 진행해 주세요.</li>
+            <li><strong>과한 압 금지</strong> · 피가 날 정도로 세게 누르거나 길게 밀지 말고, 짧게 끊어 <strong>10분 이내</strong>에 마무리해 주세요.</li>
+          </ul>
+        </article>
+
+        <article class="sj-alert-card">
+          <h3 class="sj-alert-title">시술 후 24시간 ~ 1주일 관리</h3>
+          <ul class="sj-card-list">
+            <li><span class="sj-alert-key">당일 ~ 24시간</span> · 메이크업, 뜨거운 물 세안, 과음, 격한 운동, 사우나·찜질방은 피해 주세요.</li>
+            <li><span class="sj-alert-key">1주일간 중단</span> · 각질 패드, 스크럽, 레티놀, 고함량 비타민C, AHA·BHA 등 자극성 성분은 쉬어 주세요.</li>
+            <li><span class="sj-alert-key">건조 · 색소 예방</span> · 피부가 마르면 색소가 올라올 수 있어요. <span class="sj-em">늙기싫다 조합</span>을 넉넉히 바르고, 다음 날부터 <span class="sj-em">자외선 차단제</span>를 꼼꼼히 챙겨 주세요.</li>
+          </ul>
+        </article>
+
+        <article class="sj-card sj-pad">
+          <h3 class="sj-card-title">즉시 중단 · 연락 / 진료 신호</h3>
+          <ul class="sj-card-list">
+            <li>열감, 붓기, 따가움, 가려움·발진, 진물 등이 <strong>48시간 이상 가라앉지 않거나 더 심해지면</strong> 즉시 사용을 멈추고 사진과 함께 카톡으로 알려 주세요. 증상이 심하면 피부과 진료를 받아 주세요.</li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ═══ 05 당일 ~ 7일차 회복 타임라인 ═══ -->
+    <section class="sj-section" aria-labelledby="sj-s05">
+      <div class="sj-sec-head">
+        <span class="sj-sec-num" aria-hidden="true">05</span>
+        <h2 class="sj-sec-title" id="sj-s05">당일 ~ 7일차 회복 타임라인</h2>
+      </div>
+
+      <div class="sj-table" role="table" aria-label="당일 ~ 7일차 회복 타임라인">
+        <div class="sj-tr" role="row">
+          <div class="sj-label" role="rowheader">당일 (D-day)</div>
+          <div class="sj-td" role="cell">가벼운 붉어짐·따가움·열감 가능 · <strong>카멘시트 15분 이내</strong> 진정, 메이크업·뜨거운 세안 쉬기</div>
+        </div>
+        <div class="sj-tr" role="row">
+          <div class="sj-label" role="rowheader">D+1 ~ D+2</div>
+          <div class="sj-td" role="cell">건조·당김이 올라오기 쉬운 시기 · <strong>늙기싫다 조합 넉넉히</strong> + 자외선 차단제 꼼꼼히</div>
+        </div>
+        <div class="sj-tr" role="row">
+          <div class="sj-label" role="rowheader">D+3 ~ D+5</div>
+          <div class="sj-td" role="cell">미세 각질·거칠어짐 가능 · <strong>절대 뜯거나 밀지 말고</strong> 보습만 충분히 채우기</div>
+        </div>
+        <div class="sj-tr" role="row">
+          <div class="sj-label" role="rowheader">D+7 ~ D+10</div>
+          <div class="sj-td" role="cell">피부 컨디션 회복 확인 후 다음 회차 진행 (예민·회복 느린 피부는 10일 간격)</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ FAQ ═══ -->
+    <section class="sj-section" aria-labelledby="sj-sfaq">
+      <div class="sj-sec-head">
+        <span class="sj-sec-num" aria-hidden="true">FAQ</span>
+        <h2 class="sj-sec-title" id="sj-sfaq">자주 묻는 질문</h2>
+      </div>
+
+      <div class="sj-faq-list">
+
+        <details class="sj-faq">
+          <summary>
+            <span>당일에 세안해도 되나요?</span>
+            <span class="sj-ficon" aria-hidden="true"></span>
+          </summary>
+          <div class="sj-faq-a">케어 직후에는 액티브 크림·카멘시트로 마무리하고 그대로 흡수시켜 주세요. 다음 날 아침부터 약산성 클렌저와 미온수로 부드럽게 세안하시면 됩니다.</div>
+        </details>
+
+        <details class="sj-faq">
+          <summary>
+            <span>남은 앰플은 어떻게 보관하나요?</span>
+            <span class="sj-ficon" aria-hidden="true"></span>
+          </summary>
+          <div class="sj-faq-a">개봉한 앰플은 직사광선을 피해 서늘한 곳에 두고, 위생상 가급적 빠른 시일 내에 사용해 주세요. 변색이나 냄새 변화가 있으면 사용하지 마세요.</div>
+        </details>
+
+        <details class="sj-faq">
+          <summary>
+            <span>다음 날 파데프리 해도 되나요?</span>
+            <span class="sj-ficon" aria-hidden="true"></span>
+          </summary>
+          <div class="sj-faq-a">붉어짐·열감이 가라앉은 상태라면 다음 날 가볍게 파데프리·자외선 차단제 진행이 가능합니다. 아직 따갑거나 예민하면 하루 더 보습만 해 주세요.</div>
+        </details>
+
+        <details class="sj-faq">
+          <summary>
+            <span>임신·수유 중이나 생리 기간에도 가능한가요?</span>
+            <span class="sj-ficon" aria-hidden="true"></span>
+          </summary>
+          <div class="sj-faq-a">임신·수유 중이거나 컨디션이 많이 떨어진 시기에는 진행 전 꼭 먼저 상담해 주세요. 생리 기간에는 평소보다 민감할 수 있어 강도를 낮추는 걸 권장해요.</div>
+        </details>
+
+      </div>
+    </section>
+
+    <!-- ═══ 하단 링크 & CTA ═══ -->
+    <footer class="sj-cta-wrap">
+      <a class="sj-link-btn" href="https://blog.naver.com/limuse7/223779854662" target="_blank" rel="noopener noreferrer"><span class="sj-book" aria-hidden="true">📖</span><span>리뮤즈 슈퍼젝션 블로그 원문 보기</span></a>
+      <a class="sj-cta" href="https://pf.kakao.com/_xhfUpG/chat" target="_blank" rel="noopener noreferrer">리뮤즈 에스테틱 카카오채널 1:1 문의하기</a>
+      <p class="sj-cta-note">특별히 고민인 부위나 강도가 궁금하시면 편하게 말씀해 주세요.</p>
+      <p class="sj-guide-link-wrap"><a class="sj-guide-link" href="index.html">파데프리 사용 가이드 보기 →</a></p>
+    </footer>
+    
+</main>
+</body>
+</html>
